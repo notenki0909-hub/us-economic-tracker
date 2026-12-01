@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:00:27.325Z",
+  "generatedAt": "2026-12-01T18:00:46.599Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,13 +113,13 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-01T06:00:27.332Z",
+    "generatedAt": "2026-12-01T18:00:46.609Z",
     "stats": {
       "total": 38,
       "improving": 12,
       "worsening": 11,
       "neutral": 15,
-      "surpriseCount": 7
+      "surpriseCount": 6
     },
     "headline": "38指標中、改善傾向が12件、悪化傾向が11件、横ばい・中立が15件です。",
     "improvingList": [
@@ -173,8 +173,8 @@
         "name": "JOLTS求人件数",
         "category": "雇用・所得",
         "period": {
-          "from": "2026-08-01",
-          "to": "2026-09-01"
+          "from": "2026-09-01",
+          "to": "2026-10-01"
         }
       },
       {
@@ -200,8 +200,8 @@
         "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
         "period": {
-          "from": "2026-11-26",
-          "to": "2026-11-27"
+          "from": "2026-11-27",
+          "to": "2026-11-30"
         }
       },
       {
@@ -478,15 +478,6 @@
         "period": {
           "from": "2026-10-31",
           "to": "2026-11-21"
-        }
-      },
-      {
-        "id": "job_openings_us",
-        "name": "JOLTS求人件数",
-        "category": "雇用・所得",
-        "period": {
-          "from": "2026-07-01",
-          "to": "2026-09-01"
         }
       },
       {
@@ -800,7 +791,7 @@
         "reference": {
           "label": "平常時の目安 20",
           "value": 20,
-          "current": 23.81
+          "current": 21.96
         }
       },
       {
@@ -1030,15 +1021,6 @@
         "text": "新築住宅販売件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=1.7）。"
       },
       {
-        "id": "vix_us",
-        "name": "VIX指数（恐怖指数）",
-        "category": "為替・市場",
-        "z": -1.5,
-        "level": "mid",
-        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
-        "text": "VIX指数（恐怖指数）でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
-      },
-      {
         "id": "building_permits_us",
         "name": "新築住宅建築許可件数",
         "category": "景気",
@@ -1046,6 +1028,15 @@
         "level": "mid",
         "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
         "text": "新築住宅建築許可件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
+      },
+      {
+        "id": "empire_state_us",
+        "name": "ニューヨーク連銀 製造業景気指数",
+        "category": "景気",
+        "z": -1.5,
+        "level": "mid",
+        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
+        "text": "ニューヨーク連銀 製造業景気指数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
       }
     ],
     "changeWatchFindings": [
@@ -1183,6 +1174,26 @@
         "text": "非農業部門雇用者数は、直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から改善方向に転じました（転換点を通過）。"
       },
       {
+        "id": "job_openings_us",
+        "name": "JOLTS求人件数",
+        "category": "雇用・所得",
+        "favorable": true,
+        "flipped": true,
+        "proximity": 100,
+        "period": {
+          "recent": {
+            "from": "2026-08-01",
+            "to": "2026-10-01"
+          },
+          "prior": {
+            "from": "2026-05-01",
+            "to": "2026-07-01"
+          }
+        },
+        "detail": "直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から改善方向に転じました（転換点を通過）。",
+        "text": "JOLTS求人件数は、直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から改善方向に転じました（転換点を通過）。"
+      },
+      {
         "id": "current_account_us",
         "name": "経常収支",
         "category": "対外",
@@ -1206,21 +1217,21 @@
         "id": "vix_us",
         "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
-        "favorable": false,
+        "favorable": true,
         "flipped": true,
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-11-16",
-            "to": "2026-11-27"
+            "from": "2026-11-17",
+            "to": "2026-11-30"
           },
           "prior": {
-            "from": "2026-11-02",
-            "to": "2026-11-13"
+            "from": "2026-11-03",
+            "to": "2026-11-16"
           }
         },
-        "detail": "直近（2026-11-16〜2026-11-27）の傾向が、その前（2026-11-02〜2026-11-13）から悪化方向に転じました（転換点を通過）。",
-        "text": "VIX指数（恐怖指数）は、直近（2026-11-16〜2026-11-27）の傾向が、その前（2026-11-02〜2026-11-13）から悪化方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-11-17〜2026-11-30）の傾向が、その前（2026-11-03〜2026-11-16）から改善方向に転じました（転換点を通過）。",
+        "text": "VIX指数（恐怖指数）は、直近（2026-11-17〜2026-11-30）の傾向が、その前（2026-11-03〜2026-11-16）から改善方向に転じました（転換点を通過）。"
       },
       {
         "id": "building_permits_us",
@@ -7732,7 +7743,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "Census Bureauが対象月の翌月中旬ごろ8:30 ETに公表。",
-      "nextRelease": null,
+      "nextRelease": "2026-12-16",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Advance Retail Sales: Retail Trade and Food Services (Census Bureau)",
@@ -22037,12 +22048,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-09-01",
-          "value": 7523,
+          "t": "2026-10-01",
+          "value": 7739,
           "provisional": false
         },
-        "changeFromPrev": 333,
-        "changeFromYearAgo": 354,
+        "changeFromPrev": 214,
+        "changeFromYearAgo": 569,
         "min": {
           "t": "2009-07-01",
           "value": 2232
@@ -22051,7 +22062,7 @@
           "t": "2022-03-01",
           "value": 12301
         },
-        "count": 310,
+        "count": 311,
         "start": "2000-12-01"
       },
       "changeWatch": null,
@@ -23294,7 +23305,11 @@
         },
         {
           "t": "2026-09-01",
-          "value": 7523
+          "value": 7525
+        },
+        {
+          "t": "2026-10-01",
+          "value": 7739
         }
       ]
     },
@@ -23362,7 +23377,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "BEAが四半期終了の約3か月後に公表。",
-      "nextRelease": null,
+      "nextRelease": "2026-12-18",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Balance on Current Account (BEA)",
@@ -73075,7 +73090,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-01",
+      "nextRelease": "2026-12-02",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
@@ -73083,12 +73098,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-27",
-          "value": 23.81,
+          "t": "2026-11-30",
+          "value": 21.96,
           "provisional": false
         },
-        "changeFromPrev": -2.99,
-        "changeFromYearAgo": 6.6,
+        "changeFromPrev": -1.85,
+        "changeFromYearAgo": 5.61,
         "min": {
           "t": "2017-11-03",
           "value": 9.14
@@ -73097,7 +73112,7 @@
           "t": "2020-03-16",
           "value": 82.69
         },
-        "count": 2776,
+        "count": 2777,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -84205,6 +84220,10 @@
         {
           "t": "2026-11-27",
           "value": 23.81
+        },
+        {
+          "t": "2026-11-30",
+          "value": 21.96
         }
       ]
     },

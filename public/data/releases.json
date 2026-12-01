@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27T22:35:12.932Z",
+ "generatedAt": "2026-12-01T18:00:46.702Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -298,6 +298,13 @@
     "value": 7523,
     "kind": "official",
     "prev": 7190
+   },
+   {
+    "date": "2026-12-01",
+    "t": "2026-10-01",
+    "value": 7739,
+    "kind": "official",
+    "prev": 7525
    }
   ],
   "core_pce_yoy_us": [

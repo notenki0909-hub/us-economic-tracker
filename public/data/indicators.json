@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T22:35:12.825Z",
+  "generatedAt": "2026-12-01T04:34:02.455Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,15 +113,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-11-27T22:35:12.833Z",
+    "generatedAt": "2026-12-01T04:34:02.463Z",
     "stats": {
       "total": 38,
-      "improving": 11,
-      "worsening": 12,
+      "improving": 12,
+      "worsening": 11,
       "neutral": 15,
-      "surpriseCount": 3
+      "surpriseCount": 7
     },
-    "headline": "38指標中、改善傾向が11件、悪化傾向が12件、横ばい・中立が15件です。",
+    "headline": "38指標中、改善傾向が12件、悪化傾向が11件、横ばい・中立が15件です。",
     "improvingList": [
       {
         "id": "gdp_growth_us",
@@ -187,12 +187,12 @@
         }
       },
       {
-        "id": "yield_curve_spread_us",
-        "name": "長短金利差（10年-2年国債利回り）",
-        "category": "金利",
+        "id": "sp500_us",
+        "name": "S&P500種株価指数",
+        "category": "為替・市場",
         "period": {
-          "from": "2026-11-25",
-          "to": "2026-11-27"
+          "from": "2026-11-27",
+          "to": "2026-11-30"
         }
       },
       {
@@ -200,8 +200,17 @@
         "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
         "period": {
+          "from": "2026-11-26",
+          "to": "2026-11-27"
+        }
+      },
+      {
+        "id": "credit_spread_us",
+        "name": "社債の信用スプレッド（Baa社債利回り-米10年債）",
+        "category": "金利",
+        "period": {
           "from": "2026-11-25",
-          "to": "2026-11-26"
+          "to": "2026-11-27"
         }
       },
       {
@@ -270,12 +279,12 @@
         }
       },
       {
-        "id": "sp500_us",
-        "name": "S&P500種株価指数",
-        "category": "為替・市場",
+        "id": "yield_curve_spread_us",
+        "name": "長短金利差（10年-2年国債利回り）",
+        "category": "金利",
         "period": {
-          "from": "2026-11-24",
-          "to": "2026-11-25"
+          "from": "2026-11-27",
+          "to": "2026-11-30"
         }
       },
       {
@@ -285,15 +294,6 @@
         "period": {
           "from": "2026-09-01",
           "to": "2026-10-01"
-        }
-      },
-      {
-        "id": "credit_spread_us",
-        "name": "社債の信用スプレッド（Baa社債利回り-米10年債）",
-        "category": "金利",
-        "period": {
-          "from": "2026-11-23",
-          "to": "2026-11-24"
         }
       },
       {
@@ -375,8 +375,8 @@
         "name": "米10年国債利回り",
         "category": "金利",
         "period": {
-          "from": "2026-11-24",
-          "to": "2026-11-25"
+          "from": "2026-11-25",
+          "to": "2026-11-27"
         }
       },
       {
@@ -393,8 +393,8 @@
         "name": "貿易加重ドル指数",
         "category": "為替・市場",
         "period": {
-          "from": "2026-11-19",
-          "to": "2026-11-20"
+          "from": "2026-11-25",
+          "to": "2026-11-27"
         }
       },
       {
@@ -411,8 +411,8 @@
         "name": "10年ブレークイーブン・インフレ率",
         "category": "物価",
         "period": {
-          "from": "2026-11-25",
-          "to": "2026-11-27"
+          "from": "2026-11-27",
+          "to": "2026-11-30"
         }
       },
       {
@@ -528,21 +528,21 @@
         }
       },
       {
+        "id": "yield_curve_spread_us",
+        "name": "長短金利差（10年-2年国債利回り）",
+        "category": "金利",
+        "period": {
+          "from": "2026-11-16",
+          "to": "2026-11-30"
+        }
+      },
+      {
         "id": "sp500_us",
         "name": "S&P500種株価指数",
         "category": "為替・市場",
         "period": {
-          "from": "2026-11-12",
-          "to": "2026-11-25"
-        }
-      },
-      {
-        "id": "vix_us",
-        "name": "VIX指数（恐怖指数）",
-        "category": "為替・市場",
-        "period": {
-          "from": "2026-11-13",
-          "to": "2026-11-26"
+          "from": "2026-11-16",
+          "to": "2026-11-30"
         }
       },
       {
@@ -550,8 +550,8 @@
         "name": "社債の信用スプレッド（Baa社債利回り-米10年債）",
         "category": "金利",
         "period": {
-          "from": "2026-11-10",
-          "to": "2026-11-24"
+          "from": "2026-11-13",
+          "to": "2026-11-27"
         }
       },
       {
@@ -708,7 +708,7 @@
         "reference": {
           "label": "0＝逆イールド（景気後退シグナル）との分岐",
           "value": 0,
-          "current": 0.25
+          "current": 0.19
         }
       },
       {
@@ -800,7 +800,7 @@
         "reference": {
           "label": "平常時の目安 20",
           "value": 20,
-          "current": 26.8
+          "current": 23.81
         }
       },
       {
@@ -994,6 +994,33 @@
     ],
     "surpriseFindings": [
       {
+        "id": "credit_spread_us",
+        "name": "社債の信用スプレッド（Baa社債利回り-米10年債）",
+        "category": "金利",
+        "z": -2.3,
+        "level": "mid",
+        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-2.3）。",
+        "text": "社債の信用スプレッド（Baa社債利回り-米10年債）でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-2.3）。"
+      },
+      {
+        "id": "treasury_10y_us",
+        "name": "米10年国債利回り",
+        "category": "金利",
+        "z": 1.7,
+        "level": "mid",
+        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=1.7）。",
+        "text": "米10年国債利回りでやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=1.7）。"
+      },
+      {
+        "id": "yield_curve_spread_us",
+        "name": "長短金利差（10年-2年国債利回り）",
+        "category": "金利",
+        "z": -1.7,
+        "level": "mid",
+        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.7）。",
+        "text": "長短金利差（10年-2年国債利回り）でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.7）。"
+      },
+      {
         "id": "new_home_sales_us",
         "name": "新築住宅販売件数",
         "category": "景気",
@@ -1003,6 +1030,15 @@
         "text": "新築住宅販売件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=1.7）。"
       },
       {
+        "id": "vix_us",
+        "name": "VIX指数（恐怖指数）",
+        "category": "為替・市場",
+        "z": -1.5,
+        "level": "mid",
+        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
+        "text": "VIX指数（恐怖指数）でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
+      },
+      {
         "id": "building_permits_us",
         "name": "新築住宅建築許可件数",
         "category": "景気",
@@ -1010,15 +1046,6 @@
         "level": "mid",
         "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
         "text": "新築住宅建築許可件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
-      },
-      {
-        "id": "empire_state_us",
-        "name": "ニューヨーク連銀 製造業景気指数",
-        "category": "景気",
-        "z": -1.5,
-        "level": "mid",
-        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
-        "text": "ニューヨーク連銀 製造業景気指数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
       }
     ],
     "changeWatchFindings": [
@@ -1028,10 +1055,10 @@
         "shortName": "信用スプレッド",
         "months": 3,
         "level": "normal",
-        "change": -0.01,
-        "z": 0,
+        "change": 0.02,
+        "z": 0.1,
         "warnDelta": 0.5,
-        "text": "2026-08-25（1.62）→2026-11-24（1.61）の3か月間で−0.01ポイントの変化。1986年以降の3か月間の変化と比べて通常の範囲内です（z=0）。"
+        "text": "2026-08-28（1.54）→2026-11-27（1.56）の3か月間で+0.02ポイントの変化。1986年以降の3か月間の変化と比べて通常の範囲内です（z=0.1）。"
       }
     ],
     "turningSignalFindings": [
@@ -1176,24 +1203,24 @@
         "text": "経常収支は、直近（2026-01-01〜2026-04-01）の傾向が、その前（2025-07-01〜2025-10-01）から悪化方向に転じました（転換点を通過）。"
       },
       {
-        "id": "yield_curve_spread_us",
-        "name": "長短金利差（10年-2年国債利回り）",
-        "category": "金利",
-        "favorable": true,
+        "id": "vix_us",
+        "name": "VIX指数（恐怖指数）",
+        "category": "為替・市場",
+        "favorable": false,
         "flipped": true,
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-11-13",
+            "from": "2026-11-16",
             "to": "2026-11-27"
           },
           "prior": {
-            "from": "2026-10-29",
-            "to": "2026-11-12"
+            "from": "2026-11-02",
+            "to": "2026-11-13"
           }
         },
-        "detail": "直近（2026-11-13〜2026-11-27）の傾向が、その前（2026-10-29〜2026-11-12）から改善方向に転じました（転換点を通過）。",
-        "text": "長短金利差（10年-2年国債利回り）は、直近（2026-11-13〜2026-11-27）の傾向が、その前（2026-10-29〜2026-11-12）から改善方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-11-16〜2026-11-27）の傾向が、その前（2026-11-02〜2026-11-13）から悪化方向に転じました（転換点を通過）。",
+        "text": "VIX指数（恐怖指数）は、直近（2026-11-16〜2026-11-27）の傾向が、その前（2026-11-02〜2026-11-13）から悪化方向に転じました（転換点を通過）。"
       },
       {
         "id": "building_permits_us",
@@ -1317,8 +1344,8 @@
       }
     ],
     "recoverySignal": {
-      "active": true,
-      "count": 3,
+      "active": false,
+      "count": 2,
       "total": 4,
       "items": [
         {
@@ -1334,7 +1361,7 @@
         {
           "id": "yield_curve_spread_us",
           "name": "長短金利差（10年-2年国債利回り）",
-          "contributing": true
+          "contributing": false
         },
         {
           "id": "sp500_us",
@@ -1342,7 +1369,7 @@
           "contributing": false
         }
       ],
-      "text": "景気回復局面で先行して改善するとされる米国景気先行指数（LEI）準拠の4指標（新規失業保険申請件数・耐久財受注・長短金利差（10年-2年国債利回り）・S&P500種株価指数）のうち3件が同時に改善方向にあり、景気回復を示唆するシグナルが重なっています。 この4指標はConference Board（全米産業審議委員会）が公式に定めるLEI（米国景気先行指数）の構成系列に対応しており、実際に生産・雇用へ波及する前の“気配”の段階です。一致・遅行指標（⚠️注目ポイント・🔄トレンド転換シグナル）で裏付けを確認してください。"
+      "text": "米国景気先行指数（LEI）準拠の4指標（新規失業保険申請件数・耐久財受注・長短金利差（10年-2年国債利回り）・S&P500種株価指数）のうち、同時に改善方向にあるのは2件にとどまり、明確な回復シグナルの重なりは見られません。 この4指標はConference Board（全米産業審議委員会）が公式に定めるLEI（米国景気先行指数）の構成系列に対応しており、実際に生産・雇用へ波及する前の“気配”の段階です。一致・遅行指標（⚠️注目ポイント・🔄トレンド転換シグナル）で裏付けを確認してください。"
     },
     "recessionSignal": {
       "active": false,
@@ -27547,7 +27574,7 @@
         }
       },
       "releaseSchedule": "米財務省・FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-11-30",
+      "nextRelease": "2026-12-01",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Treasury Constant Maturity Rate (Federal Reserve)",
@@ -27555,12 +27582,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-25",
-          "value": 4.85,
+          "t": "2026-11-27",
+          "value": 4.94,
           "provisional": false
         },
-        "changeFromPrev": -0.06,
-        "changeFromYearAgo": 0.84,
+        "changeFromPrev": 0.09,
+        "changeFromYearAgo": 0.94,
         "min": {
           "t": "2020-08-04",
           "value": 0.52
@@ -27569,7 +27596,7 @@
           "t": "2026-10-05",
           "value": 5.31
         },
-        "count": 2725,
+        "count": 2726,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -38473,6 +38500,10 @@
         {
           "t": "2026-11-25",
           "value": 4.85
+        },
+        {
+          "t": "2026-11-27",
+          "value": 4.94
         }
       ]
     },
@@ -40896,7 +40927,7 @@
         }
       },
       "releaseSchedule": "米財務省・FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-11-30",
+      "nextRelease": "2026-12-01",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Treasury Minus 2-Year Treasury (Federal Reserve)",
@@ -40904,12 +40935,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-27",
-          "value": 0.25,
+          "t": "2026-11-30",
+          "value": 0.19,
           "provisional": false
         },
-        "changeFromPrev": 0.01,
-        "changeFromYearAgo": -0.3,
+        "changeFromPrev": -0.06,
+        "changeFromYearAgo": -0.36,
         "min": {
           "t": "2023-07-03",
           "value": -1.08
@@ -40918,7 +40949,7 @@
           "t": "2021-03-29",
           "value": 1.59
         },
-        "count": 2726,
+        "count": 2727,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -51826,6 +51857,10 @@
         {
           "t": "2026-11-27",
           "value": 0.25
+        },
+        {
+          "t": "2026-11-30",
+          "value": 0.19
         }
       ]
     },
@@ -51913,7 +51948,7 @@
         }
       },
       "releaseSchedule": "FRBが毎営業日（H.10統計）に公表。",
-      "nextRelease": "2026-11-30",
+      "nextRelease": "2026-12-07",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Trade Weighted U.S. Dollar Index: Broad (Federal Reserve H.10)",
@@ -51921,12 +51956,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-20",
-          "value": 123.5978,
+          "t": "2026-11-27",
+          "value": 123.9881,
           "provisional": false
         },
-        "changeFromPrev": 0.0725,
-        "changeFromYearAgo": 1.9089,
+        "changeFromPrev": -0.1153,
+        "changeFromYearAgo": 2.7444,
         "min": {
           "t": "2018-02-01",
           "value": 106.4877
@@ -51935,7 +51970,7 @@
           "t": "2025-01-13",
           "value": 130.0413
         },
-        "count": 2715,
+        "count": 2719,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -62799,6 +62834,22 @@
         {
           "t": "2026-11-20",
           "value": 123.5978
+        },
+        {
+          "t": "2026-11-23",
+          "value": 124.0404
+        },
+        {
+          "t": "2026-11-24",
+          "value": 123.9998
+        },
+        {
+          "t": "2026-11-25",
+          "value": 124.1034
+        },
+        {
+          "t": "2026-11-27",
+          "value": 123.9881
         }
       ]
     },
@@ -62867,7 +62918,7 @@
         }
       },
       "releaseSchedule": "取引時間中は常時更新。本ツールは日次終値を採用。",
-      "nextRelease": "2026-11-30",
+      "nextRelease": "2026-12-01",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "S&P 500 (S&P Dow Jones Indices)",
@@ -62875,12 +62926,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-25",
-          "value": 7182.78,
+          "t": "2026-11-30",
+          "value": 7344.73,
           "provisional": false
         },
-        "changeFromPrev": -18.31,
-        "changeFromYearAgo": 416.9,
+        "changeFromPrev": 47.24,
+        "changeFromYearAgo": 495.64,
         "min": {
           "t": "2016-12-01",
           "value": 2191.08
@@ -62889,23 +62940,11 @@
           "t": "2026-10-06",
           "value": 7818.93
         },
-        "count": 2513,
-        "start": "2016-11-28"
+        "count": 2512,
+        "start": "2016-12-01"
       },
       "changeWatch": null,
       "points": [
-        {
-          "t": "2016-11-28",
-          "value": 2201.72
-        },
-        {
-          "t": "2016-11-29",
-          "value": 2204.66
-        },
-        {
-          "t": "2016-11-30",
-          "value": 2198.81
-        },
         {
           "t": "2016-12-01",
           "value": 2191.08
@@ -72945,6 +72984,14 @@
         {
           "t": "2026-11-25",
           "value": 7182.78
+        },
+        {
+          "t": "2026-11-27",
+          "value": 7297.49
+        },
+        {
+          "t": "2026-11-30",
+          "value": 7344.73
         }
       ]
     },
@@ -73028,7 +73075,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-11-30",
+      "nextRelease": "2026-12-01",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
@@ -73036,12 +73083,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-26",
-          "value": 26.8,
+          "t": "2026-11-27",
+          "value": 23.81,
           "provisional": false
         },
-        "changeFromPrev": -1.49,
-        "changeFromYearAgo": 9.61,
+        "changeFromPrev": -2.99,
+        "changeFromYearAgo": 6.6,
         "min": {
           "t": "2017-11-03",
           "value": 9.14
@@ -73050,7 +73097,7 @@
           "t": "2020-03-16",
           "value": 82.69
         },
-        "count": 2775,
+        "count": 2776,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -84154,6 +84201,10 @@
         {
           "t": "2026-11-26",
           "value": 26.8
+        },
+        {
+          "t": "2026-11-27",
+          "value": 23.81
         }
       ]
     },
@@ -88458,7 +88509,7 @@
         }
       },
       "releaseSchedule": "ムーディーズの社債利回りと米財務省の国債利回りから、毎営業日算出。",
-      "nextRelease": "2026-11-27",
+      "nextRelease": "2026-12-01",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Moody's Baa Corporate Bond Yield Relative to 10-Year Treasury (Moody's, FRB)",
@@ -88466,12 +88517,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-24",
-          "value": 1.61,
+          "t": "2026-11-27",
+          "value": 1.56,
           "provisional": false
         },
-        "changeFromPrev": 0.02,
-        "changeFromYearAgo": -0.19,
+        "changeFromPrev": -0.07,
+        "changeFromYearAgo": -0.22,
         "min": {
           "t": "2024-11-12",
           "value": 1.36
@@ -88480,26 +88531,26 @@
           "t": "2020-03-23",
           "value": 4.31
         },
-        "count": 2719,
+        "count": 2721,
         "start": "2016-01-04"
       },
       "changeWatch": {
         "windowDays": 91,
         "warnDelta": 0.5,
         "from": {
-          "t": "2026-08-25",
-          "value": 1.62
+          "t": "2026-08-28",
+          "value": 1.54
         },
         "to": {
-          "t": "2026-11-24",
-          "value": 1.61
+          "t": "2026-11-27",
+          "value": 1.56
         },
-        "change": -0.01,
-        "z": 0,
-        "topPct": 45.9,
+        "change": 0.02,
+        "z": 0.1,
+        "topPct": 40.8,
         "level": "normal",
         "historyStart": "1986-01-02",
-        "historyCount": 10161
+        "historyCount": 10163
       },
       "points": [
         {
@@ -99377,6 +99428,14 @@
         {
           "t": "2026-11-24",
           "value": 1.61
+        },
+        {
+          "t": "2026-11-25",
+          "value": 1.63
+        },
+        {
+          "t": "2026-11-27",
+          "value": 1.56
         }
       ]
     },
@@ -101333,7 +101392,7 @@
         }
       },
       "releaseSchedule": "FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-11-30",
+      "nextRelease": "2026-12-01",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Breakeven Inflation Rate (Federal Reserve)",
@@ -101341,11 +101400,11 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-27",
+          "t": "2026-11-30",
           "value": 2.15,
           "provisional": false
         },
-        "changeFromPrev": 0.03,
+        "changeFromPrev": 0,
         "changeFromYearAgo": -0.08,
         "min": {
           "t": "2020-03-19",
@@ -101355,7 +101414,7 @@
           "t": "2022-04-21",
           "value": 3.02
         },
-        "count": 2726,
+        "count": 2727,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -112262,6 +112321,10 @@
         },
         {
           "t": "2026-11-27",
+          "value": 2.15
+        },
+        {
+          "t": "2026-11-30",
           "value": 2.15
         }
       ]

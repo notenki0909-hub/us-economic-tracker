@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:34:02.455Z",
+  "generatedAt": "2026-12-01T06:00:27.325Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,7 +113,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-01T04:34:02.463Z",
+    "generatedAt": "2026-12-01T06:00:27.332Z",
     "stats": {
       "total": 38,
       "improving": 12,
@@ -7732,7 +7732,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "Census Bureauが対象月の翌月中旬ごろ8:30 ETに公表。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Advance Retail Sales: Retail Trade and Food Services (Census Bureau)",
@@ -23362,7 +23362,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "BEAが四半期終了の約3か月後に公表。",
-      "nextRelease": "2026-12-18",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Balance on Current Account (BEA)",

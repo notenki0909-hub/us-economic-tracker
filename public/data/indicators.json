@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:00:46.599Z",
+  "generatedAt": "2026-12-02T12:20:41.963Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,13 +113,13 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-01T18:00:46.609Z",
+    "generatedAt": "2026-12-02T12:20:41.968Z",
     "stats": {
       "total": 38,
       "improving": 12,
       "worsening": 11,
       "neutral": 15,
-      "surpriseCount": 6
+      "surpriseCount": 5
     },
     "headline": "38指標中、改善傾向が12件、悪化傾向が11件、横ばい・中立が15件です。",
     "improvingList": [
@@ -366,8 +366,8 @@
         "name": "FF金利（政策金利）",
         "category": "金利",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       },
       {
@@ -375,8 +375,8 @@
         "name": "米10年国債利回り",
         "category": "金利",
         "period": {
-          "from": "2026-11-25",
-          "to": "2026-11-27"
+          "from": "2026-11-27",
+          "to": "2026-11-30"
         }
       },
       {
@@ -992,15 +992,6 @@
         "level": "mid",
         "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-2.3）。",
         "text": "社債の信用スプレッド（Baa社債利回り-米10年債）でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-2.3）。"
-      },
-      {
-        "id": "treasury_10y_us",
-        "name": "米10年国債利回り",
-        "category": "金利",
-        "z": 1.7,
-        "level": "mid",
-        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=1.7）。",
-        "text": "米10年国債利回りでやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=1.7）。"
       },
       {
         "id": "yield_curve_spread_us",
@@ -22040,7 +22031,7 @@
       },
       "releaseTimeET": "10:00",
       "releaseSchedule": "BLSが対象月の翌々月上旬ごろ（雇用統計の約1か月後）に公表。",
-      "nextRelease": "2026-12-01",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Job Openings: Total Nonfarm (BLS, JOLTS)",
@@ -25708,12 +25699,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
+          "t": "2026-11-01",
           "value": 3.88,
           "provisional": false
         },
-        "changeFromPrev": 0.13,
-        "changeFromYearAgo": -0.21,
+        "changeFromPrev": 0,
+        "changeFromYearAgo": 0,
         "min": {
           "t": "2020-04-01",
           "value": 0.05
@@ -25722,7 +25713,7 @@
           "t": "1990-06-01",
           "value": 8.29
         },
-        "count": 442,
+        "count": 443,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -27494,6 +27485,10 @@
         {
           "t": "2026-10-01",
           "value": 3.88
+        },
+        {
+          "t": "2026-11-01",
+          "value": 3.88
         }
       ]
     },
@@ -27589,7 +27584,7 @@
         }
       },
       "releaseSchedule": "米財務省・FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-12-01",
+      "nextRelease": "2026-12-02",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Treasury Constant Maturity Rate (Federal Reserve)",
@@ -27597,12 +27592,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-27",
-          "value": 4.94,
+          "t": "2026-11-30",
+          "value": 4.93,
           "provisional": false
         },
-        "changeFromPrev": 0.09,
-        "changeFromYearAgo": 0.94,
+        "changeFromPrev": -0.01,
+        "changeFromYearAgo": 0.91,
         "min": {
           "t": "2020-08-04",
           "value": 0.52
@@ -27611,7 +27606,7 @@
           "t": "2026-10-05",
           "value": 5.31
         },
-        "count": 2726,
+        "count": 2727,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -38519,6 +38514,10 @@
         {
           "t": "2026-11-27",
           "value": 4.94
+        },
+        {
+          "t": "2026-11-30",
+          "value": 4.93
         }
       ]
     },

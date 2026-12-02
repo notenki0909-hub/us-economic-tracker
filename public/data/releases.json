@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T18:00:46.702Z",
+ "generatedAt": "2026-12-02T12:20:42.038Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -344,6 +344,13 @@
     "value": 3.88,
     "kind": "detected",
     "prev": 3.75
+   },
+   {
+    "date": "2026-12-02",
+    "t": "2026-11-01",
+    "value": 3.88,
+    "kind": "detected",
+    "prev": 3.88
    }
   ],
   "unemployment_rate_us": [

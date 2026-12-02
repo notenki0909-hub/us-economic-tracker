@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T12:20:42.038Z",
+ "generatedAt": "2026-12-02T23:18:36.908Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -644,6 +644,13 @@
     "value": 86,
     "kind": "official",
     "prev": 86
+   },
+   {
+    "date": "2026-12-02",
+    "t": "2026-11-01",
+    "value": 76,
+    "kind": "official",
+    "prev": 67
    }
   ],
   "avg_hourly_earnings_yoy_us": [

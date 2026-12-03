@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T23:18:36.908Z",
+ "generatedAt": "2026-12-03T16:24:09.964Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -125,6 +125,13 @@
     "value": 189000,
     "kind": "official",
     "prev": 202000
+   },
+   {
+    "date": "2026-12-03",
+    "t": "2026-11-28",
+    "value": 181000,
+    "kind": "official",
+    "prev": 191000
    }
   ],
   "fed_balance_sheet_us": [

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:24:09.864Z",
+  "generatedAt": "2026-12-03T17:26:44.324Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,7 +113,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-03T16:24:09.871Z",
+    "generatedAt": "2026-12-03T17:26:44.329Z",
     "stats": {
       "total": 38,
       "improving": 12,
@@ -411,8 +411,8 @@
         "name": "30年固定住宅ローン金利",
         "category": "金利",
         "period": {
-          "from": "2026-11-19",
-          "to": "2026-11-25"
+          "from": "2026-11-25",
+          "to": "2026-12-03"
         }
       },
       {
@@ -86188,7 +86188,7 @@
       },
       "releaseTimeET": "12:00",
       "releaseSchedule": "フレディマックが毎週木曜日に公表。",
-      "nextRelease": "2026-12-03",
+      "nextRelease": "2026-12-10",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "30-Year Fixed Rate Mortgage Average in the United States (Freddie Mac)",
@@ -86196,12 +86196,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-25",
+          "t": "2026-12-03",
           "value": 7.21,
           "provisional": false
         },
-        "changeFromPrev": -0.07,
-        "changeFromYearAgo": 0.95,
+        "changeFromPrev": 0,
+        "changeFromYearAgo": 0.98,
         "min": {
           "t": "2021-01-07",
           "value": 2.65
@@ -86210,7 +86210,7 @@
           "t": "2023-10-26",
           "value": 7.79
         },
-        "count": 569,
+        "count": 570,
         "start": "2016-01-07"
       },
       "changeWatch": null,
@@ -88489,6 +88489,10 @@
         },
         {
           "t": "2026-11-25",
+          "value": 7.21
+        },
+        {
+          "t": "2026-12-03",
           "value": 7.21
         }
       ]

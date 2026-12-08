@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T03:26:09.688Z",
+  "generatedAt": "2026-12-08T04:33:56.665Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,15 +113,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-08T03:26:09.696Z",
+    "generatedAt": "2026-12-08T04:33:56.672Z",
     "stats": {
       "total": 38,
-      "improving": 11,
-      "worsening": 13,
+      "improving": 10,
+      "worsening": 14,
       "neutral": 14,
       "surpriseCount": 6
     },
-    "headline": "38指標中、改善傾向が11件、悪化傾向が13件、横ばい・中立が14件です。",
+    "headline": "38指標中、改善傾向が10件、悪化傾向が14件、横ばい・中立が14件です。",
     "improvingList": [
       {
         "id": "gdp_growth_us",
@@ -184,15 +184,6 @@
         "period": {
           "from": "2026-08-01",
           "to": "2026-09-01"
-        }
-      },
-      {
-        "id": "credit_spread_us",
-        "name": "社債の信用スプレッド（Baa社債利回り-米10年債）",
-        "category": "金利",
-        "period": {
-          "from": "2026-12-02",
-          "to": "2026-12-03"
         }
       },
       {
@@ -303,6 +294,15 @@
         "period": {
           "from": "2026-09-01",
           "to": "2026-10-01"
+        }
+      },
+      {
+        "id": "credit_spread_us",
+        "name": "社債の信用スプレッド（Baa社債利回り-米10年債）",
+        "category": "金利",
+        "period": {
+          "from": "2026-12-03",
+          "to": "2026-12-04"
         }
       },
       {
@@ -1035,10 +1035,10 @@
         "shortName": "信用スプレッド",
         "months": 3,
         "level": "normal",
-        "change": -0.05,
-        "z": -0.1,
+        "change": 0,
+        "z": 0,
         "warnDelta": 0.5,
-        "text": "2026-09-03（1.57）→2026-12-03（1.52）の3か月間で−0.05ポイントの変化。1986年以降の3か月間の変化と比べて通常の範囲内です（z=-0.1）。"
+        "text": "2026-09-04（1.56）→2026-12-04（1.56）の3か月間で0.00ポイントの変化。1986年以降の3か月間の変化と比べて通常の範囲内です（z=0）。"
       }
     ],
     "turningSignalFindings": [
@@ -88669,12 +88669,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-03",
-          "value": 1.52,
+          "t": "2026-12-04",
+          "value": 1.56,
           "provisional": false
         },
-        "changeFromPrev": -0.03,
-        "changeFromYearAgo": -0.25,
+        "changeFromPrev": 0.04,
+        "changeFromYearAgo": -0.2,
         "min": {
           "t": "2024-11-12",
           "value": 1.36
@@ -88683,26 +88683,26 @@
           "t": "2020-03-23",
           "value": 4.31
         },
-        "count": 2725,
+        "count": 2726,
         "start": "2016-01-04"
       },
       "changeWatch": {
         "windowDays": 91,
         "warnDelta": 0.5,
         "from": {
-          "t": "2026-09-03",
-          "value": 1.57
+          "t": "2026-09-04",
+          "value": 1.56
         },
         "to": {
-          "t": "2026-12-03",
-          "value": 1.52
+          "t": "2026-12-04",
+          "value": 1.56
         },
-        "change": -0.05,
-        "z": -0.1,
-        "topPct": 54,
+        "change": 0,
+        "z": 0,
+        "topPct": 44.4,
         "level": "normal",
         "historyStart": "1986-01-02",
-        "historyCount": 10167
+        "historyCount": 10168
       },
       "points": [
         {
@@ -99604,6 +99604,10 @@
         {
           "t": "2026-12-03",
           "value": 1.52
+        },
+        {
+          "t": "2026-12-04",
+          "value": 1.56
         }
       ]
     },

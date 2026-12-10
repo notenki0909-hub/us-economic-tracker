@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:36:00.373Z",
+ "generatedAt": "2026-12-10T15:55:59.075Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -23,6 +23,13 @@
     "value": 4.08,
     "kind": "official",
     "prev": 3.72
+   },
+   {
+    "date": "2026-12-10",
+    "t": "2026-11-01",
+    "value": 3.73,
+    "kind": "official",
+    "prev": 4.08
    }
   ],
   "retail_sales_us": [
@@ -132,6 +139,13 @@
     "value": 181000,
     "kind": "official",
     "prev": 191000
+   },
+   {
+    "date": "2026-12-10",
+    "t": "2026-12-05",
+    "value": 193000,
+    "kind": "official",
+    "prev": 181000
    }
   ],
   "fed_balance_sheet_us": [
@@ -725,6 +739,13 @@
     "value": 2.76,
     "kind": "official",
     "prev": 2.56
+   },
+   {
+    "date": "2026-12-10",
+    "t": "2026-11-01",
+    "value": 2.89,
+    "kind": "official",
+    "prev": 2.76
    }
   ]
  }

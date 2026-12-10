@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:58:22.414Z",
+ "generatedAt": "2026-12-10T15:56:02.725Z",
  "source": "FRB（連邦準備制度理事会）・カンザスシティ連銀の公式ページ",
  "eventCount": 63,
  "events": [
@@ -2760,7 +2760,7 @@
    "date": "2027-03-17",
    "title": "FOMC（政策金利の決定）",
    "short": "FOMC",
-   "subtitle": "3/16–3/17の2日間会合",
+   "subtitle": "3/16–3/17の2日間会合・経済見通し（SEP）公表あり",
    "time": "14:00 ET（声明）／14:30 ET（記者会見）",
    "status": "scheduled",
    "links": []
@@ -2808,7 +2808,7 @@
    "date": "2027-06-09",
    "title": "FOMC（政策金利の決定）",
    "short": "FOMC",
-   "subtitle": "6/8–6/9の2日間会合",
+   "subtitle": "6/8–6/9の2日間会合・経済見通し（SEP）公表あり",
    "time": "14:00 ET（声明）／14:30 ET（記者会見）",
    "status": "scheduled",
    "links": []
@@ -2856,7 +2856,7 @@
    "date": "2027-09-15",
    "title": "FOMC（政策金利の決定）",
    "short": "FOMC",
-   "subtitle": "9/14–9/15の2日間会合",
+   "subtitle": "9/14–9/15の2日間会合・経済見通し（SEP）公表あり",
    "time": "14:00 ET（声明）／14:30 ET（記者会見）",
    "status": "scheduled",
    "links": []
@@ -2892,7 +2892,7 @@
    "date": "2027-11-17",
    "title": "FOMC（政策金利の決定）",
    "short": "FOMC",
-   "subtitle": "11/16–11/17の2日間会合",
+   "subtitle": "11/16–11/17の2日間会合・経済見通し（SEP）公表あり",
    "time": "14:00 ET（声明）／14:30 ET（記者会見）",
    "status": "scheduled",
    "links": []

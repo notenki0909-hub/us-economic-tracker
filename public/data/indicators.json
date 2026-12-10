@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:58:18.242Z",
+  "generatedAt": "2026-12-10T15:55:58.968Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,15 +113,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-10T04:58:18.249Z",
+    "generatedAt": "2026-12-10T15:55:58.976Z",
     "stats": {
       "total": 38,
-      "improving": 12,
-      "worsening": 13,
+      "improving": 11,
+      "worsening": 14,
       "neutral": 13,
       "surpriseCount": 4
     },
-    "headline": "38指標中、改善傾向が12件、悪化傾向が13件、横ばい・中立が13件です。",
+    "headline": "38指標中、改善傾向が11件、悪化傾向が14件、横ばい・中立が13件です。",
     "improvingList": [
       {
         "id": "gdp_growth_us",
@@ -160,15 +160,6 @@
         }
       },
       {
-        "id": "jobless_claims_us",
-        "name": "新規失業保険申請件数",
-        "category": "雇用・所得",
-        "period": {
-          "from": "2026-11-21",
-          "to": "2026-11-28"
-        }
-      },
-      {
         "id": "job_openings_us",
         "name": "JOLTS求人件数",
         "category": "雇用・所得",
@@ -191,8 +182,8 @@
         "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-07",
-          "to": "2026-12-08"
+          "from": "2026-12-08",
+          "to": "2026-12-09"
         }
       },
       {
@@ -279,6 +270,15 @@
         }
       },
       {
+        "id": "jobless_claims_us",
+        "name": "新規失業保険申請件数",
+        "category": "雇用・所得",
+        "period": {
+          "from": "2026-11-28",
+          "to": "2026-12-05"
+        }
+      },
+      {
         "id": "current_account_us",
         "name": "経常収支",
         "category": "対外",
@@ -357,8 +357,8 @@
         "name": "消費者物価指数（CPI）",
         "category": "物価",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       },
       {
@@ -465,21 +465,12 @@
         "name": "コアCPI（食品・エネルギー除く）",
         "category": "物価",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       }
     ],
     "continuingImprovingList": [
-      {
-        "id": "jobless_claims_us",
-        "name": "新規失業保険申請件数",
-        "category": "雇用・所得",
-        "period": {
-          "from": "2026-11-07",
-          "to": "2026-11-28"
-        }
-      },
       {
         "id": "personal_income_mom_us",
         "name": "個人所得（前月比）",
@@ -655,7 +646,7 @@
         "reference": {
           "label": "景気後退の警戒目安 30万件",
           "value": 300000,
-          "current": 181000
+          "current": 193000
         }
       },
       {
@@ -767,7 +758,7 @@
         "reference": {
           "label": "平常時の目安 20",
           "value": 20,
-          "current": 21.83
+          "current": 20.73
         }
       },
       {
@@ -1139,6 +1130,26 @@
         "text": "非農業部門雇用者数は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。"
       },
       {
+        "id": "jobless_claims_us",
+        "name": "新規失業保険申請件数",
+        "category": "雇用・所得",
+        "favorable": true,
+        "flipped": true,
+        "proximity": 100,
+        "period": {
+          "recent": {
+            "from": "2026-11-14",
+            "to": "2026-12-05"
+          },
+          "prior": {
+            "from": "2026-10-17",
+            "to": "2026-11-07"
+          }
+        },
+        "detail": "直近（2026-11-14〜2026-12-05）の傾向が、その前（2026-10-17〜2026-11-07）から改善方向に転じました（転換点を通過）。",
+        "text": "新規失業保険申請件数は、直近（2026-11-14〜2026-12-05）の傾向が、その前（2026-10-17〜2026-11-07）から改善方向に転じました（転換点を通過）。"
+      },
+      {
         "id": "job_openings_us",
         "name": "JOLTS求人件数",
         "category": "雇用・所得",
@@ -1207,16 +1218,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-11-25",
-            "to": "2026-12-08"
+            "from": "2026-11-26",
+            "to": "2026-12-09"
           },
           "prior": {
-            "from": "2026-11-11",
-            "to": "2026-11-24"
+            "from": "2026-11-12",
+            "to": "2026-11-25"
           }
         },
-        "detail": "直近（2026-11-25〜2026-12-08）の傾向が、その前（2026-11-11〜2026-11-24）から改善方向に転じました（転換点を通過）。",
-        "text": "VIX指数（恐怖指数）は、直近（2026-11-25〜2026-12-08）の傾向が、その前（2026-11-11〜2026-11-24）から改善方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-11-26〜2026-12-09）の傾向が、その前（2026-11-12〜2026-11-25）から改善方向に転じました（転換点を通過）。",
+        "text": "VIX指数（恐怖指数）は、直近（2026-11-26〜2026-12-09）の傾向が、その前（2026-11-12〜2026-11-25）から改善方向に転じました（転換点を通過）。"
       },
       {
         "id": "building_permits_us",
@@ -9567,7 +9578,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "BLSが対象月の翌月中旬ごろ8:30 ET（日本時間 夜〜深夜）に公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Consumer Price Index for All Urban Consumers (BLS)",
@@ -9575,12 +9586,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 4.08,
+          "t": "2026-11-01",
+          "value": 3.73,
           "provisional": false
         },
-        "changeFromPrev": 0.36,
-        "changeFromYearAgo": 1.06,
+        "changeFromPrev": -0.35,
+        "changeFromYearAgo": 1.03,
         "min": {
           "t": "2009-07-01",
           "value": -1.96
@@ -9589,7 +9600,7 @@
           "t": "2022-06-01",
           "value": 8.98
         },
-        "count": 441,
+        "count": 442,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -11357,6 +11368,10 @@
         {
           "t": "2026-10-01",
           "value": 4.08
+        },
+        {
+          "t": "2026-11-01",
+          "value": 3.73
         }
       ]
     },
@@ -19698,7 +19713,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "米国労働省が毎週木曜日8:30 ETに公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-17",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Initial Claims (U.S. Department of Labor)",
@@ -19706,12 +19721,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-28",
-          "value": 181000,
+          "t": "2026-12-05",
+          "value": 193000,
           "provisional": false
         },
-        "changeFromPrev": -10000,
-        "changeFromYearAgo": -37000,
+        "changeFromPrev": 12000,
+        "changeFromYearAgo": -23000,
         "min": {
           "t": "2026-11-28",
           "value": 181000
@@ -19720,7 +19735,7 @@
           "t": "2020-04-04",
           "value": 6137000
         },
-        "count": 570,
+        "count": 571,
         "start": "2016-01-02"
       },
       "changeWatch": null,
@@ -22004,6 +22019,10 @@
         {
           "t": "2026-11-28",
           "value": 181000
+        },
+        {
+          "t": "2026-12-05",
+          "value": 193000
         }
       ]
     },
@@ -73215,7 +73234,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-11",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
@@ -73223,12 +73242,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-08",
-          "value": 21.83,
+          "t": "2026-12-09",
+          "value": 20.73,
           "provisional": false
         },
-        "changeFromPrev": -1.43,
-        "changeFromYearAgo": 5.17,
+        "changeFromPrev": -1.1,
+        "changeFromYearAgo": 3.8,
         "min": {
           "t": "2017-11-03",
           "value": 9.14
@@ -73237,7 +73256,7 @@
           "t": "2020-03-16",
           "value": 82.69
         },
-        "count": 2783,
+        "count": 2784,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -84373,6 +84392,10 @@
         {
           "t": "2026-12-08",
           "value": 21.83
+        },
+        {
+          "t": "2026-12-09",
+          "value": 20.73
         }
       ]
     },
@@ -135863,7 +135886,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "BLSが対象月の翌月中旬ごろ8:30 ET（日本時間 夜〜深夜）に、総合CPIと同時に公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Consumer Price Index for All Urban Consumers: All Items Less Food and Energy (BLS)",
@@ -135871,12 +135894,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 2.76,
+          "t": "2026-11-01",
+          "value": 2.89,
           "provisional": false
         },
-        "changeFromPrev": 0.2,
-        "changeFromYearAgo": -0.26,
+        "changeFromPrev": 0.13,
+        "changeFromYearAgo": 0.26,
         "min": {
           "t": "2010-10-01",
           "value": 0.61
@@ -135885,7 +135908,7 @@
           "t": "2022-09-01",
           "value": 6.63
         },
-        "count": 441,
+        "count": 442,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -137653,6 +137676,10 @@
         {
           "t": "2026-10-01",
           "value": 2.76
+        },
+        {
+          "t": "2026-11-01",
+          "value": 2.89
         }
       ]
     }

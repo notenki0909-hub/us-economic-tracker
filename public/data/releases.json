@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T15:55:59.075Z",
+ "generatedAt": "2026-12-11T07:02:00.180Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -232,6 +232,13 @@
     "value": 6737773,
     "kind": "official",
     "prev": 6732044
+   },
+   {
+    "date": "2026-12-10",
+    "t": "2026-12-09",
+    "value": 6743107,
+    "kind": "official",
+    "prev": 6737773
    }
   ],
   "industrial_production_us": [
@@ -534,6 +541,13 @@
     "date": "2026-12-03",
     "t": "2026-12-03",
     "value": 7.21,
+    "kind": "official",
+    "prev": 7.21
+   },
+   {
+    "date": "2026-12-10",
+    "t": "2026-12-10",
+    "value": 7.23,
     "kind": "official",
     "prev": 7.21
    }

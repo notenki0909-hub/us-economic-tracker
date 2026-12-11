@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:55:58.968Z",
+  "generatedAt": "2026-12-11T07:02:00.092Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,13 +113,13 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-10T15:55:58.976Z",
+    "generatedAt": "2026-12-11T07:02:00.099Z",
     "stats": {
       "total": 38,
       "improving": 11,
       "worsening": 14,
       "neutral": 13,
-      "surpriseCount": 4
+      "surpriseCount": 5
     },
     "headline": "38指標中、改善傾向が11件、悪化傾向が14件、横ばい・中立が13件です。",
     "improvingList": [
@@ -169,12 +169,21 @@
         }
       },
       {
+        "id": "yield_curve_spread_us",
+        "name": "長短金利差（10年-2年国債利回り）",
+        "category": "金利",
+        "period": {
+          "from": "2026-12-09",
+          "to": "2026-12-10"
+        }
+      },
+      {
         "id": "sp500_us",
         "name": "S&P500種株価指数",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-07",
-          "to": "2026-12-08"
+          "from": "2026-12-08",
+          "to": "2026-12-09"
         }
       },
       {
@@ -184,15 +193,6 @@
         "period": {
           "from": "2026-12-08",
           "to": "2026-12-09"
-        }
-      },
-      {
-        "id": "credit_spread_us",
-        "name": "社債の信用スプレッド（Baa社債利回り-米10年債）",
-        "category": "金利",
-        "period": {
-          "from": "2026-12-07",
-          "to": "2026-12-08"
         }
       },
       {
@@ -297,21 +297,21 @@
         }
       },
       {
-        "id": "yield_curve_spread_us",
-        "name": "長短金利差（10年-2年国債利回り）",
-        "category": "金利",
-        "period": {
-          "from": "2026-12-08",
-          "to": "2026-12-09"
-        }
-      },
-      {
         "id": "building_permits_us",
         "name": "新築住宅建築許可件数",
         "category": "景気",
         "period": {
           "from": "2026-09-01",
           "to": "2026-10-01"
+        }
+      },
+      {
+        "id": "credit_spread_us",
+        "name": "社債の信用スプレッド（Baa社債利回り-米10年債）",
+        "category": "金利",
+        "period": {
+          "from": "2026-12-08",
+          "to": "2026-12-09"
         }
       },
       {
@@ -384,8 +384,8 @@
         "name": "米10年国債利回り",
         "category": "金利",
         "period": {
-          "from": "2026-12-07",
-          "to": "2026-12-08"
+          "from": "2026-12-08",
+          "to": "2026-12-09"
         }
       },
       {
@@ -393,8 +393,8 @@
         "name": "FRBバランスシート（総資産）",
         "category": "金利",
         "period": {
-          "from": "2026-11-25",
-          "to": "2026-12-02"
+          "from": "2026-12-02",
+          "to": "2026-12-09"
         }
       },
       {
@@ -411,8 +411,8 @@
         "name": "30年固定住宅ローン金利",
         "category": "金利",
         "period": {
-          "from": "2026-11-25",
-          "to": "2026-12-03"
+          "from": "2026-12-03",
+          "to": "2026-12-10"
         }
       },
       {
@@ -420,8 +420,8 @@
         "name": "10年ブレークイーブン・インフレ率",
         "category": "物価",
         "period": {
-          "from": "2026-12-08",
-          "to": "2026-12-09"
+          "from": "2026-12-09",
+          "to": "2026-12-10"
         }
       },
       {
@@ -514,8 +514,8 @@
         "name": "長短金利差（10年-2年国債利回り）",
         "category": "金利",
         "period": {
-          "from": "2026-11-25",
-          "to": "2026-12-09"
+          "from": "2026-11-27",
+          "to": "2026-12-10"
         }
       },
       {
@@ -656,7 +656,7 @@
         "reference": {
           "label": "0＝逆イールド（景気後退シグナル）との分岐",
           "value": 0,
-          "current": 0.14
+          "current": 0.15
         }
       },
       {
@@ -968,6 +968,15 @@
         "text": "貿易収支で非常に大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-2.6）。"
       },
       {
+        "id": "treasury_10y_us",
+        "name": "米10年国債利回り",
+        "category": "金利",
+        "z": -1.7,
+        "level": "mid",
+        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.7）。",
+        "text": "米10年国債利回りでやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.7）。"
+      },
+      {
         "id": "new_home_sales_us",
         "name": "新築住宅販売件数",
         "category": "景気",
@@ -1002,10 +1011,10 @@
         "shortName": "信用スプレッド",
         "months": 3,
         "level": "normal",
-        "change": -0.02,
-        "z": 0,
+        "change": 0.02,
+        "z": 0.1,
         "warnDelta": 0.5,
-        "text": "2026-09-08（1.57）→2026-12-08（1.55）の3か月間で−0.02ポイントの変化。1986年以降の3か月間の変化と比べて通常の範囲内です（z=0）。"
+        "text": "2026-09-09（1.55）→2026-12-09（1.57）の3か月間で+0.02ポイントの変化。1986年以降の3か月間の変化と比べて通常の範囲内です（z=0.1）。"
       }
     ],
     "turningSignalFindings": [
@@ -1198,16 +1207,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-11-24",
-            "to": "2026-12-08"
+            "from": "2026-11-25",
+            "to": "2026-12-09"
           },
           "prior": {
-            "from": "2026-11-10",
-            "to": "2026-11-23"
+            "from": "2026-11-11",
+            "to": "2026-11-24"
           }
         },
-        "detail": "直近（2026-11-24〜2026-12-08）の傾向が、その前（2026-11-10〜2026-11-23）から改善方向に転じました（転換点を通過）。",
-        "text": "S&P500種株価指数は、直近（2026-11-24〜2026-12-08）の傾向が、その前（2026-11-10〜2026-11-23）から改善方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-11-25〜2026-12-09）の傾向が、その前（2026-11-11〜2026-11-24）から改善方向に転じました（転換点を通過）。",
+        "text": "S&P500種株価指数は、直近（2026-11-25〜2026-12-09）の傾向が、その前（2026-11-11〜2026-11-24）から改善方向に転じました（転換点を通過）。"
       },
       {
         "id": "vix_us",
@@ -1258,16 +1267,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-11-24",
-            "to": "2026-12-08"
+            "from": "2026-11-25",
+            "to": "2026-12-09"
           },
           "prior": {
-            "from": "2026-11-09",
-            "to": "2026-11-23"
+            "from": "2026-11-10",
+            "to": "2026-11-24"
           }
         },
-        "detail": "直近（2026-11-24〜2026-12-08）の傾向が、その前（2026-11-09〜2026-11-23）から改善方向に転じました（転換点を通過）。",
-        "text": "社債の信用スプレッド（Baa社債利回り-米10年債）は、直近（2026-11-24〜2026-12-08）の傾向が、その前（2026-11-09〜2026-11-23）から改善方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-11-25〜2026-12-09）の傾向が、その前（2026-11-10〜2026-11-24）から改善方向に転じました（転換点を通過）。",
+        "text": "社債の信用スプレッド（Baa社債利回り-米10年債）は、直近（2026-11-25〜2026-12-09）の傾向が、その前（2026-11-10〜2026-11-24）から改善方向に転じました（転換点を通過）。"
       },
       {
         "id": "philly_fed_us",
@@ -27657,7 +27666,7 @@
         }
       },
       "releaseSchedule": "米財務省・FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-11",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Treasury Constant Maturity Rate (Federal Reserve)",
@@ -27665,12 +27674,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-08",
-          "value": 5.01,
+          "t": "2026-12-09",
+          "value": 4.92,
           "provisional": false
         },
-        "changeFromPrev": 0,
-        "changeFromYearAgo": 0.84,
+        "changeFromPrev": -0.09,
+        "changeFromYearAgo": 0.74,
         "min": {
           "t": "2020-08-04",
           "value": 0.52
@@ -27679,7 +27688,7 @@
           "t": "2026-10-05",
           "value": 5.31
         },
-        "count": 2733,
+        "count": 2734,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -38615,6 +38624,10 @@
         {
           "t": "2026-12-08",
           "value": 5.01
+        },
+        {
+          "t": "2026-12-09",
+          "value": 4.92
         }
       ]
     },
@@ -38676,7 +38689,7 @@
       },
       "releaseTimeET": "16:30",
       "releaseSchedule": "FRBが毎週木曜日（H.4.1統計）に公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-17",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Total Assets (Federal Reserve H.4.1)",
@@ -38684,12 +38697,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-02",
-          "value": 6737773,
+          "t": "2026-12-09",
+          "value": 6743107,
           "provisional": false
         },
-        "changeFromPrev": 5729,
-        "changeFromYearAgo": 185354,
+        "changeFromPrev": 5334,
+        "changeFromYearAgo": 207326,
         "min": {
           "t": "2019-08-28",
           "value": 3759946
@@ -38698,7 +38711,7 @@
           "t": "2022-04-13",
           "value": 8965487
         },
-        "count": 570,
+        "count": 571,
         "start": "2016-01-06"
       },
       "changeWatch": null,
@@ -40982,6 +40995,10 @@
         {
           "t": "2026-12-02",
           "value": 6737773
+        },
+        {
+          "t": "2026-12-09",
+          "value": 6743107
         }
       ]
     },
@@ -41042,7 +41059,7 @@
         }
       },
       "releaseSchedule": "米財務省・FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-11",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Treasury Minus 2-Year Treasury (Federal Reserve)",
@@ -41050,12 +41067,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-09",
-          "value": 0.14,
+          "t": "2026-12-10",
+          "value": 0.15,
           "provisional": false
         },
-        "changeFromPrev": -0.04,
-        "changeFromYearAgo": -0.43,
+        "changeFromPrev": 0.01,
+        "changeFromYearAgo": -0.44,
         "min": {
           "t": "2023-07-03",
           "value": -1.08
@@ -41064,7 +41081,7 @@
           "t": "2021-03-29",
           "value": 1.59
         },
-        "count": 2734,
+        "count": 2735,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -52004,6 +52021,10 @@
         {
           "t": "2026-12-09",
           "value": 0.14
+        },
+        {
+          "t": "2026-12-10",
+          "value": 0.15
         }
       ]
     },
@@ -63081,7 +63102,7 @@
         }
       },
       "releaseSchedule": "取引時間中は常時更新。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-11",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "S&P 500 (S&P Dow Jones Indices)",
@@ -63089,12 +63110,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-08",
-          "value": 7257.08,
+          "t": "2026-12-09",
+          "value": 7258.07,
           "provisional": false
         },
-        "changeFromPrev": 34.54,
-        "changeFromYearAgo": 410.57,
+        "changeFromPrev": 0.99,
+        "changeFromYearAgo": 417.56,
         "min": {
           "t": "2020-03-23",
           "value": 2237.4
@@ -63103,7 +63124,7 @@
           "t": "2026-10-06",
           "value": 7818.93
         },
-        "count": 2511,
+        "count": 2512,
         "start": "2016-12-12"
       },
       "changeWatch": null,
@@ -73151,6 +73172,10 @@
         {
           "t": "2026-12-08",
           "value": 7257.08
+        },
+        {
+          "t": "2026-12-09",
+          "value": 7258.07
         }
       ]
     },
@@ -86322,7 +86347,7 @@
       },
       "releaseTimeET": "12:00",
       "releaseSchedule": "フレディマックが毎週木曜日に公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-17",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "30-Year Fixed Rate Mortgage Average in the United States (Freddie Mac)",
@@ -86330,12 +86355,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-03",
-          "value": 7.21,
+          "t": "2026-12-10",
+          "value": 7.23,
           "provisional": false
         },
-        "changeFromPrev": 0,
-        "changeFromYearAgo": 0.98,
+        "changeFromPrev": 0.02,
+        "changeFromYearAgo": 1.04,
         "min": {
           "t": "2021-01-07",
           "value": 2.65
@@ -86344,7 +86369,7 @@
           "t": "2023-10-26",
           "value": 7.79
         },
-        "count": 570,
+        "count": 571,
         "start": "2016-01-07"
       },
       "changeWatch": null,
@@ -88628,6 +88653,10 @@
         {
           "t": "2026-12-03",
           "value": 7.21
+        },
+        {
+          "t": "2026-12-10",
+          "value": 7.23
         }
       ]
     },
@@ -88704,7 +88733,7 @@
         }
       },
       "releaseSchedule": "ムーディーズの社債利回りと米財務省の国債利回りから、毎営業日算出。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-11",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Moody's Baa Corporate Bond Yield Relative to 10-Year Treasury (Moody's, FRB)",
@@ -88712,12 +88741,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-08",
-          "value": 1.55,
+          "t": "2026-12-09",
+          "value": 1.57,
           "provisional": false
         },
-        "changeFromPrev": -0.01,
-        "changeFromYearAgo": -0.18,
+        "changeFromPrev": 0.02,
+        "changeFromYearAgo": -0.16,
         "min": {
           "t": "2024-11-12",
           "value": 1.36
@@ -88726,26 +88755,26 @@
           "t": "2020-03-23",
           "value": 4.31
         },
-        "count": 2728,
+        "count": 2729,
         "start": "2016-01-04"
       },
       "changeWatch": {
         "windowDays": 91,
         "warnDelta": 0.5,
         "from": {
-          "t": "2026-09-08",
-          "value": 1.57
-        },
-        "to": {
-          "t": "2026-12-08",
+          "t": "2026-09-09",
           "value": 1.55
         },
-        "change": -0.02,
-        "z": 0,
-        "topPct": 48.1,
+        "to": {
+          "t": "2026-12-09",
+          "value": 1.57
+        },
+        "change": 0.02,
+        "z": 0.1,
+        "topPct": 40.8,
         "level": "normal",
         "historyStart": "1986-01-02",
-        "historyCount": 10170
+        "historyCount": 10171
       },
       "points": [
         {
@@ -99659,6 +99688,10 @@
         {
           "t": "2026-12-08",
           "value": 1.55
+        },
+        {
+          "t": "2026-12-09",
+          "value": 1.57
         }
       ]
     },
@@ -101615,7 +101648,7 @@
         }
       },
       "releaseSchedule": "FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-12-10",
+      "nextRelease": "2026-12-11",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Breakeven Inflation Rate (Federal Reserve)",
@@ -101623,12 +101656,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-09",
-          "value": 2.11,
+          "t": "2026-12-10",
+          "value": 2.13,
           "provisional": false
         },
-        "changeFromPrev": -0.02,
-        "changeFromYearAgo": -0.15,
+        "changeFromPrev": 0.02,
+        "changeFromYearAgo": -0.12,
         "min": {
           "t": "2020-03-19",
           "value": 0.5
@@ -101637,7 +101670,7 @@
           "t": "2022-04-21",
           "value": 3.02
         },
-        "count": 2734,
+        "count": 2735,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -112577,6 +112610,10 @@
         {
           "t": "2026-12-09",
           "value": 2.11
+        },
+        {
+          "t": "2026-12-10",
+          "value": 2.13
         }
       ]
     },

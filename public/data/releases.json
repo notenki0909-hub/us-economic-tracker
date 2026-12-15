@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T07:02:00.180Z",
+ "generatedAt": "2026-12-15T20:50:27.053Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -582,6 +582,13 @@
     "value": 7.8,
     "kind": "official",
     "prev": 25.5
+   },
+   {
+    "date": "2026-12-15",
+    "t": "2026-12-01",
+    "value": 15.9,
+    "kind": "official",
+    "prev": 7.8
    }
   ],
   "ppi_core_yoy_us": [
@@ -598,6 +605,13 @@
     "value": 5.04,
     "kind": "official",
     "prev": 5.02
+   },
+   {
+    "date": "2026-12-15",
+    "t": "2026-11-01",
+    "value": 4.94,
+    "kind": "official",
+    "prev": 4.74
    }
   ],
   "capacity_utilization_us": [

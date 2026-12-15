@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:16:26.980Z",
+  "generatedAt": "2026-12-15T20:50:26.966Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,15 +113,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-15T11:16:26.987Z",
+    "generatedAt": "2026-12-15T20:50:26.972Z",
     "stats": {
       "total": 38,
-      "improving": 10,
-      "worsening": 14,
+      "improving": 9,
+      "worsening": 15,
       "neutral": 14,
-      "surpriseCount": 5
+      "surpriseCount": 4
     },
-    "headline": "38指標中、改善傾向が10件、悪化傾向が14件、横ばい・中立が14件です。",
+    "headline": "38指標中、改善傾向が9件、悪化傾向が15件、横ばい・中立が14件です。",
     "improvingList": [
       {
         "id": "gdp_growth_us",
@@ -169,30 +169,21 @@
         }
       },
       {
-        "id": "sp500_us",
-        "name": "S&P500種株価指数",
-        "category": "為替・市場",
-        "period": {
-          "from": "2026-12-10",
-          "to": "2026-12-11"
-        }
-      },
-      {
-        "id": "vix_us",
-        "name": "VIX指数（恐怖指数）",
-        "category": "為替・市場",
-        "period": {
-          "from": "2026-12-10",
-          "to": "2026-12-11"
-        }
-      },
-      {
         "id": "personal_income_mom_us",
         "name": "個人所得（前月比）",
         "category": "雇用・所得",
         "period": {
           "from": "2026-09-01",
           "to": "2026-10-01"
+        }
+      },
+      {
+        "id": "empire_state_us",
+        "name": "ニューヨーク連銀 製造業景気指数",
+        "category": "景気",
+        "period": {
+          "from": "2026-11-01",
+          "to": "2026-12-01"
         }
       },
       {
@@ -288,6 +279,24 @@
         }
       },
       {
+        "id": "sp500_us",
+        "name": "S&P500種株価指数",
+        "category": "為替・市場",
+        "period": {
+          "from": "2026-12-11",
+          "to": "2026-12-14"
+        }
+      },
+      {
+        "id": "vix_us",
+        "name": "VIX指数（恐怖指数）",
+        "category": "為替・市場",
+        "period": {
+          "from": "2026-12-11",
+          "to": "2026-12-14"
+        }
+      },
+      {
         "id": "building_permits_us",
         "name": "新築住宅建築許可件数",
         "category": "景気",
@@ -324,21 +333,12 @@
         }
       },
       {
-        "id": "empire_state_us",
-        "name": "ニューヨーク連銀 製造業景気指数",
-        "category": "景気",
-        "period": {
-          "from": "2026-10-01",
-          "to": "2026-11-01"
-        }
-      },
-      {
         "id": "ppi_core_yoy_us",
         "name": "生産者物価指数（PPI・コア）",
         "category": "物価",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       }
     ],
@@ -481,6 +481,15 @@
         }
       },
       {
+        "id": "empire_state_us",
+        "name": "ニューヨーク連銀 製造業景気指数",
+        "category": "景気",
+        "period": {
+          "from": "2026-10-01",
+          "to": "2026-12-01"
+        }
+      },
+      {
         "id": "new_home_sales_us",
         "name": "新築住宅販売件数",
         "category": "景気",
@@ -523,8 +532,8 @@
         "name": "S&P500種株価指数",
         "category": "為替・市場",
         "period": {
-          "from": "2026-11-30",
-          "to": "2026-12-11"
+          "from": "2026-12-01",
+          "to": "2026-12-14"
         }
       },
       {
@@ -534,6 +543,15 @@
         "period": {
           "from": "2026-08-01",
           "to": "2026-10-01"
+        }
+      },
+      {
+        "id": "ppi_core_yoy_us",
+        "name": "生産者物価指数（PPI・コア）",
+        "category": "物価",
+        "period": {
+          "from": "2026-09-01",
+          "to": "2026-11-01"
         }
       }
     ],
@@ -695,7 +713,7 @@
         "reference": {
           "label": "0＝拡大・縮小の分岐",
           "value": 0,
-          "current": 7.8
+          "current": 15.9
         }
       },
       {
@@ -767,7 +785,7 @@
         "reference": {
           "label": "平常時の目安 20",
           "value": 20,
-          "current": 23.25
+          "current": 24.61
         }
       },
       {
@@ -977,6 +995,15 @@
         "text": "貿易収支で非常に大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-2.6）。"
       },
       {
+        "id": "sp500_us",
+        "name": "S&P500種株価指数",
+        "category": "為替・市場",
+        "z": -1.8,
+        "level": "mid",
+        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.8）。",
+        "text": "S&P500種株価指数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.8）。"
+      },
+      {
         "id": "new_home_sales_us",
         "name": "新築住宅販売件数",
         "category": "景気",
@@ -986,15 +1013,6 @@
         "text": "新築住宅販売件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=1.7）。"
       },
       {
-        "id": "vix_us",
-        "name": "VIX指数（恐怖指数）",
-        "category": "為替・市場",
-        "z": -1.5,
-        "level": "mid",
-        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
-        "text": "VIX指数（恐怖指数）でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
-      },
-      {
         "id": "building_permits_us",
         "name": "新築住宅建築許可件数",
         "category": "景気",
@@ -1002,15 +1020,6 @@
         "level": "mid",
         "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
         "text": "新築住宅建築許可件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
-      },
-      {
-        "id": "empire_state_us",
-        "name": "ニューヨーク連銀 製造業景気指数",
-        "category": "景気",
-        "z": -1.5,
-        "level": "mid",
-        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
-        "text": "ニューヨーク連銀 製造業景気指数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
       }
     ],
     "changeWatchFindings": [
@@ -1211,21 +1220,21 @@
         "id": "vix_us",
         "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
-        "favorable": true,
+        "favorable": false,
         "flipped": true,
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-11-30",
-            "to": "2026-12-11"
+            "from": "2026-12-01",
+            "to": "2026-12-14"
           },
           "prior": {
-            "from": "2026-11-16",
-            "to": "2026-11-27"
+            "from": "2026-11-17",
+            "to": "2026-11-30"
           }
         },
-        "detail": "直近（2026-11-30〜2026-12-11）の傾向が、その前（2026-11-16〜2026-11-27）から改善方向に転じました（転換点を通過）。",
-        "text": "VIX指数（恐怖指数）は、直近（2026-11-30〜2026-12-11）の傾向が、その前（2026-11-16〜2026-11-27）から改善方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-12-01〜2026-12-14）の傾向が、その前（2026-11-17〜2026-11-30）から悪化方向に転じました（転換点を通過）。",
+        "text": "VIX指数（恐怖指数）は、直近（2026-12-01〜2026-12-14）の傾向が、その前（2026-11-17〜2026-11-30）から悪化方向に転じました（転換点を通過）。"
       },
       {
         "id": "building_permits_us",
@@ -1266,46 +1275,6 @@
         },
         "detail": "直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。",
         "text": "フィラデルフィア連銀 製造業景況指数は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。"
-      },
-      {
-        "id": "empire_state_us",
-        "name": "ニューヨーク連銀 製造業景気指数",
-        "category": "景気",
-        "favorable": false,
-        "flipped": true,
-        "proximity": 100,
-        "period": {
-          "recent": {
-            "from": "2026-09-01",
-            "to": "2026-11-01"
-          },
-          "prior": {
-            "from": "2026-06-01",
-            "to": "2026-08-01"
-          }
-        },
-        "detail": "直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。",
-        "text": "ニューヨーク連銀 製造業景気指数は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。"
-      },
-      {
-        "id": "ppi_core_yoy_us",
-        "name": "生産者物価指数（PPI・コア）",
-        "category": "物価",
-        "favorable": false,
-        "flipped": true,
-        "proximity": 100,
-        "period": {
-          "recent": {
-            "from": "2026-08-01",
-            "to": "2026-10-01"
-          },
-          "prior": {
-            "from": "2026-05-01",
-            "to": "2026-07-01"
-          }
-        },
-        "detail": "直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から悪化方向に転じました（転換点を通過）。",
-        "text": "生産者物価指数（PPI・コア）は、直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から悪化方向に転じました（転換点を通過）。"
       },
       {
         "id": "adp_employment_us",
@@ -63127,7 +63096,7 @@
         }
       },
       "releaseSchedule": "取引時間中は常時更新。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-14",
+      "nextRelease": "2026-12-16",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "S&P 500 (S&P Dow Jones Indices)",
@@ -63135,12 +63104,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-11",
-          "value": 7066.17,
+          "t": "2026-12-14",
+          "value": 6984.58,
           "provisional": false
         },
-        "changeFromPrev": 19.6,
-        "changeFromYearAgo": 165.17,
+        "changeFromPrev": -81.59,
+        "changeFromYearAgo": 157.17,
         "min": {
           "t": "2020-03-23",
           "value": 2237.4
@@ -63149,27 +63118,11 @@
           "t": "2026-10-06",
           "value": 7818.93
         },
-        "count": 2514,
-        "start": "2016-12-12"
+        "count": 2511,
+        "start": "2016-12-16"
       },
       "changeWatch": null,
       "points": [
-        {
-          "t": "2016-12-12",
-          "value": 2256.96
-        },
-        {
-          "t": "2016-12-13",
-          "value": 2271.72
-        },
-        {
-          "t": "2016-12-14",
-          "value": 2253.28
-        },
-        {
-          "t": "2016-12-15",
-          "value": 2262.03
-        },
         {
           "t": "2016-12-16",
           "value": 2258.07
@@ -73209,6 +73162,10 @@
         {
           "t": "2026-12-11",
           "value": 7066.17
+        },
+        {
+          "t": "2026-12-14",
+          "value": 6984.58
         }
       ]
     },
@@ -73292,7 +73249,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-15",
+      "nextRelease": "2026-12-16",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
@@ -73300,12 +73257,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-11",
-          "value": 23.25,
+          "t": "2026-12-14",
+          "value": 24.61,
           "provisional": false
         },
-        "changeFromPrev": -2.98,
-        "changeFromYearAgo": 8.4,
+        "changeFromPrev": 1.36,
+        "changeFromYearAgo": 8.87,
         "min": {
           "t": "2017-11-03",
           "value": 9.14
@@ -73314,7 +73271,7 @@
           "t": "2020-03-16",
           "value": 82.69
         },
-        "count": 2786,
+        "count": 2787,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -84462,6 +84419,10 @@
         {
           "t": "2026-12-11",
           "value": 23.25
+        },
+        {
+          "t": "2026-12-14",
+          "value": 24.61
         }
       ]
     },
@@ -127792,7 +127753,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "ニューヨーク連銀が毎月15日ごろ（休日の場合は翌営業日）に公表。",
-      "nextRelease": "2026-12-15",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Current General Business Conditions; Diffusion Index for New York (SA)",
@@ -127800,12 +127761,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-01",
-          "value": 7.8,
+          "t": "2026-12-01",
+          "value": 15.9,
           "provisional": false
         },
-        "changeFromPrev": -17.7,
-        "changeFromYearAgo": -5.7,
+        "changeFromPrev": 8.1,
+        "changeFromYearAgo": 19.6,
         "min": {
           "t": "2020-04-01",
           "value": -80
@@ -127814,7 +127775,7 @@
           "t": "2004-04-01",
           "value": 39
         },
-        "count": 305,
+        "count": 306,
         "start": "2001-07-01"
       },
       "changeWatch": null,
@@ -129038,6 +128999,10 @@
         {
           "t": "2026-11-01",
           "value": 7.8
+        },
+        {
+          "t": "2026-12-01",
+          "value": 15.9
         }
       ]
     },
@@ -130985,7 +130950,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "BLSが毎月中旬ごろ（CPIの前後）に公表。",
-      "nextRelease": "2026-12-15",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Producer Price Index by Commodity: Final Demand: Final Demand Less Foods and Energy (BLS)",
@@ -130993,12 +130958,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 5.04,
+          "t": "2026-11-01",
+          "value": 4.94,
           "provisional": false
         },
-        "changeFromPrev": 0.02,
-        "changeFromYearAgo": 2.07,
+        "changeFromPrev": 0.2,
+        "changeFromYearAgo": 1.71,
         "min": {
           "t": "2020-05-01",
           "value": 0.17
@@ -131007,7 +130972,7 @@
           "t": "2022-03-01",
           "value": 9.68
         },
-        "count": 187,
+        "count": 188,
         "start": "2011-04-01"
       },
       "changeWatch": null,
@@ -131746,19 +131711,23 @@
         },
         {
           "t": "2026-07-01",
-          "value": 4.3
+          "value": 4.36
         },
         {
           "t": "2026-08-01",
-          "value": 4.7
+          "value": 4.74
         },
         {
           "t": "2026-09-01",
-          "value": 5.02
+          "value": 5.07
         },
         {
           "t": "2026-10-01",
-          "value": 5.04
+          "value": 4.74
+        },
+        {
+          "t": "2026-11-01",
+          "value": 4.94
         }
       ]
     },

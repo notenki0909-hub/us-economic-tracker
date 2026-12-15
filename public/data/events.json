@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T07:02:04.489Z",
+ "generatedAt": "2026-12-15T11:16:31.954Z",
  "source": "FRB（連邦準備制度理事会）・カンザスシティ連銀の公式ページ",
  "eventCount": 65,
  "events": [
@@ -2726,8 +2726,16 @@
    "short": "副議長（監督） Bowman",
    "subtitle": "Opening Remarks (via pre-recorded video) ／ At the Financial Stability Board Modernisation Virtual Outreach (Virtual)",
    "time": "07:00 ET",
-   "status": "scheduled",
-   "links": []
+   "status": "done",
+   "links": [
+    {
+     "label": "講演原稿（公式）",
+     "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm"
+    }
+   ],
+   "result": {
+    "headline": "Supervision and Regulation"
+   }
   },
   {
    "id": "speech-20261216-bowman",

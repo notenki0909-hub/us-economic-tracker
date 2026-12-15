@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T11:16:31.954Z",
+ "generatedAt": "2026-12-15T12:09:26.172Z",
  "source": "FRB（連邦準備制度理事会）・カンザスシティ連銀の公式ページ",
  "eventCount": 65,
  "events": [
@@ -2746,8 +2746,16 @@
    "short": "副議長（監督） Bowman",
    "subtitle": "Monetary Policy and Supervision and Regulation ／ At the Yale CEO Summit, New York, N.Y.",
    "time": "09:00 ET",
-   "status": "scheduled",
-   "links": []
+   "status": "done",
+   "links": [
+    {
+     "label": "講演原稿（公式）",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
+    }
+   ],
+   "result": {
+    "headline": "Introductory Remarks"
+   }
   },
   {
    "id": "fomc-minutes-20261209",

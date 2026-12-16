@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T20:50:27.053Z",
+ "generatedAt": "2026-12-16T22:07:06.517Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -53,6 +53,13 @@
     "value": 0.21,
     "kind": "official",
     "prev": 0.83
+   },
+   {
+    "date": "2026-12-16",
+    "t": "2026-11-01",
+    "value": 0.01,
+    "kind": "official",
+    "prev": 0.29
    }
   ],
   "jobless_claims_us": [
@@ -262,6 +269,13 @@
     "value": 103.3954,
     "kind": "official",
     "prev": 103.8458
+   },
+   {
+    "date": "2026-12-16",
+    "t": "2026-11-01",
+    "value": 102.2902,
+    "kind": "official",
+    "prev": 102.4152
    }
   ],
   "current_account_us": [
@@ -628,6 +642,13 @@
     "value": 76.3633,
     "kind": "official",
     "prev": 76.7729
+   },
+   {
+    "date": "2026-12-16",
+    "t": "2026-11-01",
+    "value": 76.688,
+    "kind": "official",
+    "prev": 76.8908
    }
   ],
   "building_permits_us": [

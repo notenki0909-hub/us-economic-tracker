@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T12:09:26.172Z",
+ "generatedAt": "2026-12-16T22:07:10.632Z",
  "source": "FRB（連邦準備制度理事会）・カンザスシティ連銀の公式ページ",
  "eventCount": 65,
  "events": [
@@ -2731,10 +2731,14 @@
     {
      "label": "講演原稿（公式）",
      "url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261215a.htm"
+    },
+    {
+     "label": "講演原稿（公式）",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
     }
    ],
    "result": {
-    "headline": "Supervision and Regulation"
+    "headline": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy"
    }
   },
   {
@@ -2751,10 +2755,14 @@
     {
      "label": "講演原稿（公式）",
      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm"
+    },
+    {
+     "label": "講演原稿（公式）",
+     "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm"
     }
    ],
    "result": {
-    "headline": "Introductory Remarks"
+    "headline": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy"
    }
   },
   {

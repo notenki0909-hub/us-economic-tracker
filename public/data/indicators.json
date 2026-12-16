@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:56:08.681Z",
+  "generatedAt": "2026-12-16T22:07:06.449Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,7 +113,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-16T06:56:08.688Z",
+    "generatedAt": "2026-12-16T22:07:06.455Z",
     "stats": {
       "total": 38,
       "improving": 10,
@@ -229,8 +229,8 @@
         "name": "鉱工業生産指数",
         "category": "景気",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       },
       {
@@ -238,8 +238,8 @@
         "name": "小売売上高",
         "category": "景気",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       },
       {
@@ -301,8 +301,8 @@
         "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-11",
-          "to": "2026-12-14"
+          "from": "2026-12-14",
+          "to": "2026-12-15"
         }
       },
       {
@@ -384,8 +384,8 @@
         "name": "米10年国債利回り",
         "category": "金利",
         "period": {
-          "from": "2026-12-11",
-          "to": "2026-12-14"
+          "from": "2026-12-14",
+          "to": "2026-12-15"
         }
       },
       {
@@ -429,8 +429,8 @@
         "name": "WTI原油価格",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-07",
-          "to": "2026-12-08"
+          "from": "2026-12-14",
+          "to": "2026-12-15"
         }
       },
       {
@@ -447,8 +447,8 @@
         "name": "設備稼働率（鉱工業全体）",
         "category": "景気",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       },
       {
@@ -653,7 +653,7 @@
         "reference": {
           "label": "0%＝増加・減少の分岐",
           "value": 0,
-          "current": 0.21
+          "current": 0.01
         }
       },
       {
@@ -785,7 +785,7 @@
         "reference": {
           "label": "平常時の目安 20",
           "value": 20,
-          "current": 24.61
+          "current": 25.4
         }
       },
       {
@@ -1100,21 +1100,21 @@
         "id": "retail_sales_us",
         "name": "小売売上高",
         "category": "景気",
-        "favorable": true,
+        "favorable": false,
         "flipped": true,
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-08-01",
-            "to": "2026-10-01"
+            "from": "2026-09-01",
+            "to": "2026-11-01"
           },
           "prior": {
-            "from": "2026-05-01",
-            "to": "2026-07-01"
+            "from": "2026-06-01",
+            "to": "2026-08-01"
           }
         },
-        "detail": "直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から改善方向に転じました（転換点を通過）。",
-        "text": "小売売上高は、直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から改善方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。",
+        "text": "小売売上高は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。"
       },
       {
         "id": "sahm_rule_us",
@@ -1225,16 +1225,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-12-01",
-            "to": "2026-12-14"
+            "from": "2026-12-02",
+            "to": "2026-12-15"
           },
           "prior": {
-            "from": "2026-11-17",
-            "to": "2026-11-30"
+            "from": "2026-11-18",
+            "to": "2026-12-01"
           }
         },
-        "detail": "直近（2026-12-01〜2026-12-14）の傾向が、その前（2026-11-17〜2026-11-30）から悪化方向に転じました（転換点を通過）。",
-        "text": "VIX指数（恐怖指数）は、直近（2026-12-01〜2026-12-14）の傾向が、その前（2026-11-17〜2026-11-30）から悪化方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-12-02〜2026-12-15）の傾向が、その前（2026-11-18〜2026-12-01）から悪化方向に転じました（転換点を通過）。",
+        "text": "VIX指数（恐怖指数）は、直近（2026-12-02〜2026-12-15）の傾向が、その前（2026-11-18〜2026-12-01）から悪化方向に転じました（転換点を通過）。"
       },
       {
         "id": "building_permits_us",
@@ -1302,19 +1302,19 @@
         "category": "景気",
         "favorable": true,
         "flipped": false,
-        "proximity": 94,
+        "proximity": 88,
         "period": {
           "recent": {
-            "from": "2026-08-01",
-            "to": "2026-10-01"
+            "from": "2026-09-01",
+            "to": "2026-11-01"
           },
           "prior": {
-            "from": "2026-05-01",
-            "to": "2026-07-01"
+            "from": "2026-06-01",
+            "to": "2026-08-01"
           }
         },
-        "detail": "直近（2026-08-01〜2026-10-01）は改善方向ですが、その前（2026-05-01〜2026-07-01）と比べて勢いが6%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。",
-        "text": "鉱工業生産指数は直近（2026-08-01〜2026-10-01）改善方向ですが、その前（2026-05-01〜2026-07-01）と比べて勢いが6%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。"
+        "detail": "直近（2026-09-01〜2026-11-01）は改善方向ですが、その前（2026-06-01〜2026-08-01）と比べて勢いが12%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。",
+        "text": "鉱工業生産指数は直近（2026-09-01〜2026-11-01）改善方向ですが、その前（2026-06-01〜2026-08-01）と比べて勢いが12%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。"
       },
       {
         "id": "credit_spread_us",
@@ -4099,7 +4099,7 @@
       },
       "releaseTimeET": "09:15",
       "releaseSchedule": "FRBが対象月の翌月中旬ごろに公表。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Industrial Production Index (Federal Reserve)",
@@ -4107,12 +4107,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 102.2421,
+          "t": "2026-11-01",
+          "value": 102.2902,
           "provisional": false
         },
-        "changeFromPrev": -0.4364,
-        "changeFromYearAgo": 1.6689,
+        "changeFromPrev": -0.125,
+        "changeFromYearAgo": 1.8491,
         "min": {
           "t": "1991-03-01",
           "value": 59.538
@@ -4121,7 +4121,7 @@
           "t": "2018-09-01",
           "value": 102.9581
         },
-        "count": 442,
+        "count": 443,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -5876,23 +5876,27 @@
         },
         {
           "t": "2026-06-01",
-          "value": 101.9827
+          "value": 101.9524
         },
         {
           "t": "2026-07-01",
-          "value": 102.2082
+          "value": 102.2517
         },
         {
           "t": "2026-08-01",
-          "value": 102.0644
+          "value": 102.236
         },
         {
           "t": "2026-09-01",
-          "value": 102.6785
+          "value": 102.8173
         },
         {
           "t": "2026-10-01",
-          "value": 102.2421
+          "value": 102.4152
+        },
+        {
+          "t": "2026-11-01",
+          "value": 102.2902
         }
       ]
     },
@@ -7746,7 +7750,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "Census Bureauが対象月の翌月中旬ごろ8:30 ETに公表。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Advance Retail Sales: Retail Trade and Food Services (Census Bureau)",
@@ -7754,12 +7758,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 0.21,
+          "t": "2026-11-01",
+          "value": 0.01,
           "provisional": false
         },
-        "changeFromPrev": -0.62,
-        "changeFromYearAgo": 0.24,
+        "changeFromPrev": -0.28,
+        "changeFromYearAgo": -0.6,
         "min": {
           "t": "2020-04-01",
           "value": -14.18
@@ -7768,7 +7772,7 @@
           "t": "2020-05-01",
           "value": 19.42
         },
-        "count": 417,
+        "count": 418,
         "start": "1992-02-01"
       },
       "changeWatch": null,
@@ -9395,11 +9399,11 @@
         },
         {
           "t": "2025-11-01",
-          "value": 0.72
+          "value": 0.61
         },
         {
           "t": "2025-12-01",
-          "value": 0.11
+          "value": 0.22
         },
         {
           "t": "2026-01-01",
@@ -9435,11 +9439,15 @@
         },
         {
           "t": "2026-09-01",
-          "value": 0.83
+          "value": 0.82
         },
         {
           "t": "2026-10-01",
-          "value": 0.21
+          "value": 0.29
+        },
+        {
+          "t": "2026-11-01",
+          "value": 0.01
         }
       ]
     },
@@ -27624,7 +27632,7 @@
         }
       },
       "releaseSchedule": "米財務省・FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": "2026-12-17",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Treasury Constant Maturity Rate (Federal Reserve)",
@@ -27632,12 +27640,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-14",
-          "value": 4.86,
+          "t": "2026-12-15",
+          "value": 4.84,
           "provisional": false
         },
         "changeFromPrev": -0.02,
-        "changeFromYearAgo": 0.67,
+        "changeFromYearAgo": 0.66,
         "min": {
           "t": "2020-08-04",
           "value": 0.52
@@ -27646,7 +27654,7 @@
           "t": "2026-10-05",
           "value": 5.31
         },
-        "count": 2737,
+        "count": 2738,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -38598,6 +38606,10 @@
         {
           "t": "2026-12-14",
           "value": 4.86
+        },
+        {
+          "t": "2026-12-15",
+          "value": 4.84
         }
       ]
     },
@@ -41029,7 +41041,7 @@
         }
       },
       "releaseSchedule": "米財務省・FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": "2026-12-17",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Treasury Minus 2-Year Treasury (Federal Reserve)",
@@ -73261,7 +73273,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": "2026-12-17",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
@@ -73269,12 +73281,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-14",
-          "value": 24.61,
+          "t": "2026-12-15",
+          "value": 25.4,
           "provisional": false
         },
-        "changeFromPrev": 1.36,
-        "changeFromYearAgo": 8.87,
+        "changeFromPrev": 0.79,
+        "changeFromYearAgo": 8.9,
         "min": {
           "t": "2017-11-03",
           "value": 9.14
@@ -73283,7 +73295,7 @@
           "t": "2020-03-16",
           "value": 82.69
         },
-        "count": 2787,
+        "count": 2788,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -84435,6 +84447,10 @@
         {
           "t": "2026-12-14",
           "value": 24.61
+        },
+        {
+          "t": "2026-12-15",
+          "value": 25.4
         }
       ]
     },
@@ -88747,7 +88763,7 @@
         }
       },
       "releaseSchedule": "ムーディーズの社債利回りと米財務省の国債利回りから、毎営業日算出。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": "2026-12-17",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Moody's Baa Corporate Bond Yield Relative to 10-Year Treasury (Moody's, FRB)",
@@ -101674,7 +101690,7 @@
         }
       },
       "releaseSchedule": "FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": "2026-12-17",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Breakeven Inflation Rate (Federal Reserve)",
@@ -112741,7 +112757,7 @@
         }
       },
       "releaseSchedule": "米エネルギー情報局（EIA）が毎営業日公表。FREDへの反映は数日遅れることがある。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": "2026-12-23",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Crude Oil Prices: West Texas Intermediate (EIA)",
@@ -112749,12 +112765,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-08",
-          "value": 84.21,
+          "t": "2026-12-15",
+          "value": 77.73,
           "provisional": false
         },
-        "changeFromPrev": 0.63,
-        "changeFromYearAgo": 25.17,
+        "changeFromPrev": -1.46,
+        "changeFromYearAgo": 20.76,
         "min": {
           "t": "2020-04-20",
           "value": -36.98
@@ -112763,7 +112779,7 @@
           "t": "2022-03-08",
           "value": 123.64
         },
-        "count": 2736,
+        "count": 2741,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -123711,6 +123727,26 @@
         {
           "t": "2026-12-08",
           "value": 84.21
+        },
+        {
+          "t": "2026-12-09",
+          "value": 83.93
+        },
+        {
+          "t": "2026-12-10",
+          "value": 83.75
+        },
+        {
+          "t": "2026-12-11",
+          "value": 79
+        },
+        {
+          "t": "2026-12-14",
+          "value": 79.19
+        },
+        {
+          "t": "2026-12-15",
+          "value": 77.73
         }
       ]
     },
@@ -129098,7 +129134,7 @@
       },
       "releaseTimeET": "09:15",
       "releaseSchedule": "FRBが鉱工業生産指数（G.17）と同時に、毎月中旬ごろに公表。",
-      "nextRelease": "2026-12-16",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Capacity Utilization: Total Index (Federal Reserve Board)",
@@ -129106,12 +129142,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 76.7608,
+          "t": "2026-11-01",
+          "value": 76.688,
           "provisional": false
         },
-        "changeFromPrev": -0.4358,
-        "changeFromYearAgo": 0.2244,
+        "changeFromPrev": -0.2028,
+        "changeFromYearAgo": 0.3151,
         "min": {
           "t": "2020-04-01",
           "value": 63.8851
@@ -129120,7 +129156,7 @@
           "t": "1994-12-01",
           "value": 85.0559
         },
-        "count": 442,
+        "count": 443,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -130875,23 +130911,27 @@
         },
         {
           "t": "2026-06-01",
-          "value": 76.9808
+          "value": 76.9579
         },
         {
           "t": "2026-07-01",
-          "value": 77.0516
+          "value": 77.0844
         },
         {
           "t": "2026-08-01",
-          "value": 76.8404
+          "value": 76.9696
         },
         {
           "t": "2026-09-01",
-          "value": 77.1966
+          "value": 77.301
         },
         {
           "t": "2026-10-01",
-          "value": 76.7608
+          "value": 76.8908
+        },
+        {
+          "t": "2026-11-01",
+          "value": 76.688
         }
       ]
     },

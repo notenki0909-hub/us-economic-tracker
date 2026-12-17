@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:42:21.322Z",
+  "generatedAt": "2026-12-17T18:53:27.631Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,15 +113,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-17T07:42:21.328Z",
+    "generatedAt": "2026-12-17T18:53:27.638Z",
     "stats": {
       "total": 38,
-      "improving": 11,
-      "worsening": 14,
+      "improving": 13,
+      "worsening": 12,
       "neutral": 13,
       "surpriseCount": 4
     },
-    "headline": "38指標中、改善傾向が11件、悪化傾向が14件、横ばい・中立が13件です。",
+    "headline": "38指標中、改善傾向が13件、悪化傾向が12件、横ばい・中立が13件です。",
     "improvingList": [
       {
         "id": "gdp_growth_us",
@@ -160,6 +160,15 @@
         }
       },
       {
+        "id": "jobless_claims_us",
+        "name": "新規失業保険申請件数",
+        "category": "雇用・所得",
+        "period": {
+          "from": "2026-12-05",
+          "to": "2026-12-12"
+        }
+      },
+      {
         "id": "job_openings_us",
         "name": "JOLTS求人件数",
         "category": "雇用・所得",
@@ -180,6 +189,15 @@
       {
         "id": "sp500_us",
         "name": "S&P500種株価指数",
+        "category": "為替・市場",
+        "period": {
+          "from": "2026-12-15",
+          "to": "2026-12-16"
+        }
+      },
+      {
+        "id": "vix_us",
+        "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
         "period": {
           "from": "2026-12-15",
@@ -270,15 +288,6 @@
         }
       },
       {
-        "id": "jobless_claims_us",
-        "name": "新規失業保険申請件数",
-        "category": "雇用・所得",
-        "period": {
-          "from": "2026-11-28",
-          "to": "2026-12-05"
-        }
-      },
-      {
         "id": "current_account_us",
         "name": "経常収支",
         "category": "対外",
@@ -297,21 +306,12 @@
         }
       },
       {
-        "id": "vix_us",
-        "name": "VIX指数（恐怖指数）",
-        "category": "為替・市場",
-        "period": {
-          "from": "2026-12-14",
-          "to": "2026-12-15"
-        }
-      },
-      {
         "id": "building_permits_us",
         "name": "新築住宅建築許可件数",
         "category": "景気",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       },
       {
@@ -328,8 +328,8 @@
         "name": "フィラデルフィア連銀 製造業景況指数",
         "category": "景気",
         "period": {
-          "from": "2026-10-01",
-          "to": "2026-11-01"
+          "from": "2026-11-01",
+          "to": "2026-12-01"
         }
       },
       {
@@ -411,8 +411,8 @@
         "name": "30年固定住宅ローン金利",
         "category": "金利",
         "period": {
-          "from": "2026-12-03",
-          "to": "2026-12-10"
+          "from": "2026-12-10",
+          "to": "2026-12-17"
         }
       },
       {
@@ -516,6 +516,15 @@
         "period": {
           "from": "2026-08-01",
           "to": "2026-10-01"
+        }
+      },
+      {
+        "id": "building_permits_us",
+        "name": "新築住宅建築許可件数",
+        "category": "景気",
+        "period": {
+          "from": "2026-09-01",
+          "to": "2026-11-01"
         }
       },
       {
@@ -664,7 +673,7 @@
         "reference": {
           "label": "景気後退の警戒目安 30万件",
           "value": 300000,
-          "current": 193000
+          "current": 181000
         }
       },
       {
@@ -684,7 +693,7 @@
         "reference": {
           "label": "0＝拡大・縮小の分岐",
           "value": 0,
-          "current": 6.3
+          "current": 2.3
         }
       },
       {
@@ -776,7 +785,7 @@
         "reference": {
           "label": "平常時の目安 20",
           "value": 20,
-          "current": 25.4
+          "current": 23.77
         }
       },
       {
@@ -1007,10 +1016,10 @@
         "id": "building_permits_us",
         "name": "新築住宅建築許可件数",
         "category": "景気",
-        "z": -1.5,
+        "z": -1.6,
         "level": "mid",
-        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。",
-        "text": "新築住宅建築許可件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.5）。"
+        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.6）。",
+        "text": "新築住宅建築許可件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.6）。"
       }
     ],
     "changeWatchFindings": [
@@ -1156,16 +1165,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-11-14",
-            "to": "2026-12-05"
+            "from": "2026-11-21",
+            "to": "2026-12-12"
           },
           "prior": {
-            "from": "2026-10-17",
-            "to": "2026-11-07"
+            "from": "2026-10-24",
+            "to": "2026-11-14"
           }
         },
-        "detail": "直近（2026-11-14〜2026-12-05）の傾向が、その前（2026-10-17〜2026-11-07）から改善方向に転じました（転換点を通過）。",
-        "text": "新規失業保険申請件数は、直近（2026-11-14〜2026-12-05）の傾向が、その前（2026-10-17〜2026-11-07）から改善方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-11-21〜2026-12-12）の傾向が、その前（2026-10-24〜2026-11-14）から改善方向に転じました（転換点を通過）。",
+        "text": "新規失業保険申請件数は、直近（2026-11-21〜2026-12-12）の傾向が、その前（2026-10-24〜2026-11-14）から改善方向に転じました（転換点を通過）。"
       },
       {
         "id": "job_openings_us",
@@ -1236,36 +1245,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-12-02",
-            "to": "2026-12-15"
+            "from": "2026-12-03",
+            "to": "2026-12-16"
           },
           "prior": {
-            "from": "2026-11-18",
-            "to": "2026-12-01"
+            "from": "2026-11-19",
+            "to": "2026-12-02"
           }
         },
-        "detail": "直近（2026-12-02〜2026-12-15）の傾向が、その前（2026-11-18〜2026-12-01）から悪化方向に転じました（転換点を通過）。",
-        "text": "VIX指数（恐怖指数）は、直近（2026-12-02〜2026-12-15）の傾向が、その前（2026-11-18〜2026-12-01）から悪化方向に転じました（転換点を通過）。"
-      },
-      {
-        "id": "building_permits_us",
-        "name": "新築住宅建築許可件数",
-        "category": "景気",
-        "favorable": false,
-        "flipped": true,
-        "proximity": 100,
-        "period": {
-          "recent": {
-            "from": "2026-08-01",
-            "to": "2026-10-01"
-          },
-          "prior": {
-            "from": "2026-05-01",
-            "to": "2026-07-01"
-          }
-        },
-        "detail": "直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から悪化方向に転じました（転換点を通過）。",
-        "text": "新築住宅建築許可件数は、直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から悪化方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-12-03〜2026-12-16）の傾向が、その前（2026-11-19〜2026-12-02）から悪化方向に転じました（転換点を通過）。",
+        "text": "VIX指数（恐怖指数）は、直近（2026-12-03〜2026-12-16）の傾向が、その前（2026-11-19〜2026-12-02）から悪化方向に転じました（転換点を通過）。"
       },
       {
         "id": "philly_fed_us",
@@ -1276,16 +1265,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-09-01",
-            "to": "2026-11-01"
+            "from": "2026-10-01",
+            "to": "2026-12-01"
           },
           "prior": {
-            "from": "2026-06-01",
-            "to": "2026-08-01"
+            "from": "2026-07-01",
+            "to": "2026-09-01"
           }
         },
-        "detail": "直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。",
-        "text": "フィラデルフィア連銀 製造業景況指数は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-10-01〜2026-12-01）の傾向が、その前（2026-07-01〜2026-09-01）から悪化方向に転じました（転換点を通過）。",
+        "text": "フィラデルフィア連銀 製造業景況指数は、直近（2026-10-01〜2026-12-01）の傾向が、その前（2026-07-01〜2026-09-01）から悪化方向に転じました（転換点を通過）。"
       },
       {
         "id": "adp_employment_us",
@@ -19699,7 +19688,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "米国労働省が毎週木曜日8:30 ETに公表。",
-      "nextRelease": "2026-12-17",
+      "nextRelease": "2026-12-24",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Initial Claims (U.S. Department of Labor)",
@@ -19707,12 +19696,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-05",
-          "value": 193000,
+          "t": "2026-12-12",
+          "value": 181000,
           "provisional": false
         },
-        "changeFromPrev": 12000,
-        "changeFromYearAgo": -23000,
+        "changeFromPrev": -14000,
+        "changeFromYearAgo": -54000,
         "min": {
           "t": "2026-11-28",
           "value": 181000
@@ -19721,7 +19710,7 @@
           "t": "2020-04-04",
           "value": 6137000
         },
-        "count": 571,
+        "count": 572,
         "start": "2016-01-02"
       },
       "changeWatch": null,
@@ -22008,7 +21997,11 @@
         },
         {
           "t": "2026-12-05",
-          "value": 193000
+          "value": 195000
+        },
+        {
+          "t": "2026-12-12",
+          "value": 181000
         }
       ]
     },
@@ -73288,7 +73281,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-17",
+      "nextRelease": "2026-12-18",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
@@ -73296,12 +73289,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-15",
-          "value": 25.4,
+          "t": "2026-12-16",
+          "value": 23.77,
           "provisional": false
         },
-        "changeFromPrev": 0.79,
-        "changeFromYearAgo": 8.9,
+        "changeFromPrev": -1.63,
+        "changeFromYearAgo": 7.29,
         "min": {
           "t": "2017-11-03",
           "value": 9.14
@@ -73310,7 +73303,7 @@
           "t": "2020-03-16",
           "value": 82.69
         },
-        "count": 2788,
+        "count": 2789,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -84466,6 +84459,10 @@
         {
           "t": "2026-12-15",
           "value": 25.4
+        },
+        {
+          "t": "2026-12-16",
+          "value": 23.77
         }
       ]
     },
@@ -84530,7 +84527,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "米国センサス局が、新築住宅着工・許可件数として毎月中旬ごろに公表。",
-      "nextRelease": "2026-12-17",
+      "nextRelease": "2026-12-23",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "New Private Housing Units Authorized by Building Permits (U.S. Census Bureau)",
@@ -84538,12 +84535,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 1297,
+          "t": "2026-11-01",
+          "value": 1191,
           "provisional": false
         },
-        "changeFromPrev": -101,
-        "changeFromYearAgo": -121,
+        "changeFromPrev": -106,
+        "changeFromYearAgo": -223,
         "min": {
           "t": "2009-03-01",
           "value": 513
@@ -84552,7 +84549,7 @@
           "t": "2005-09-01",
           "value": 2263
         },
-        "count": 442,
+        "count": 443,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -86324,6 +86321,10 @@
         {
           "t": "2026-10-01",
           "value": 1297
+        },
+        {
+          "t": "2026-11-01",
+          "value": 1191
         }
       ]
     },
@@ -86392,7 +86393,7 @@
       },
       "releaseTimeET": "12:00",
       "releaseSchedule": "フレディマックが毎週木曜日に公表。",
-      "nextRelease": "2026-12-17",
+      "nextRelease": "2026-12-24",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "30-Year Fixed Rate Mortgage Average in the United States (Freddie Mac)",
@@ -86400,12 +86401,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-10",
-          "value": 7.23,
+          "t": "2026-12-17",
+          "value": 7.15,
           "provisional": false
         },
-        "changeFromPrev": 0.02,
-        "changeFromYearAgo": 1.04,
+        "changeFromPrev": -0.08,
+        "changeFromYearAgo": 0.93,
         "min": {
           "t": "2021-01-07",
           "value": 2.65
@@ -86414,7 +86415,7 @@
           "t": "2023-10-26",
           "value": 7.79
         },
-        "count": 571,
+        "count": 572,
         "start": "2016-01-07"
       },
       "changeWatch": null,
@@ -88702,6 +88703,10 @@
         {
           "t": "2026-12-10",
           "value": 7.23
+        },
+        {
+          "t": "2026-12-17",
+          "value": 7.15
         }
       ]
     },
@@ -99832,7 +99837,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "フィラデルフィア連銀が毎月第3木曜日ごろに公表。",
-      "nextRelease": "2026-12-17",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Philadelphia Fed Manufacturing Business Outlook Survey: Current General Activity (SA)",
@@ -99840,12 +99845,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-11-01",
-          "value": 6.3,
+          "t": "2026-12-01",
+          "value": 2.3,
           "provisional": false
         },
-        "changeFromPrev": -14.6,
-        "changeFromYearAgo": 5.7,
+        "changeFromPrev": -4,
+        "changeFromYearAgo": 11.1,
         "min": {
           "t": "2020-04-01",
           "value": -58.7
@@ -99854,7 +99859,7 @@
           "t": "2021-04-01",
           "value": 48.8
         },
-        "count": 443,
+        "count": 444,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -101630,6 +101635,10 @@
         {
           "t": "2026-11-01",
           "value": 6.3
+        },
+        {
+          "t": "2026-12-01",
+          "value": 2.3
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T22:07:06.517Z",
+ "generatedAt": "2026-12-17T18:53:27.716Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -153,6 +153,13 @@
     "value": 193000,
     "kind": "official",
     "prev": 181000
+   },
+   {
+    "date": "2026-12-17",
+    "t": "2026-12-12",
+    "value": 181000,
+    "kind": "official",
+    "prev": 195000
    }
   ],
   "fed_balance_sheet_us": [
@@ -564,6 +571,13 @@
     "value": 7.23,
     "kind": "official",
     "prev": 7.21
+   },
+   {
+    "date": "2026-12-17",
+    "t": "2026-12-17",
+    "value": 7.15,
+    "kind": "official",
+    "prev": 7.23
    }
   ],
   "philly_fed_us": [
@@ -580,6 +594,13 @@
     "value": 6.3,
     "kind": "official",
     "prev": 20.9
+   },
+   {
+    "date": "2026-12-17",
+    "t": "2026-12-01",
+    "value": 2.3,
+    "kind": "official",
+    "prev": 6.3
    }
   ],
   "empire_state_us": [
@@ -665,6 +686,13 @@
     "value": 1295,
     "kind": "official",
     "prev": 1398
+   },
+   {
+    "date": "2026-12-17",
+    "t": "2026-11-01",
+    "value": 1191,
+    "kind": "official",
+    "prev": 1297
    }
   ],
   "real_earnings_yoy_us": [

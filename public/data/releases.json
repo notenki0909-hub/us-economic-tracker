@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:53:27.716Z",
+ "generatedAt": "2026-12-18T07:04:51.854Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -253,6 +253,13 @@
     "value": 6743107,
     "kind": "official",
     "prev": 6737773
+   },
+   {
+    "date": "2026-12-17",
+    "t": "2026-12-16",
+    "value": 6749679,
+    "kind": "official",
+    "prev": 6743107
    }
   ],
   "industrial_production_us": [

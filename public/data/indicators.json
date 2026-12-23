@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T07:45:38.312Z",
+  "generatedAt": "2026-12-23T19:51:15.714Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,15 +113,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-23T07:45:38.320Z",
+    "generatedAt": "2026-12-23T19:51:15.719Z",
     "stats": {
       "total": 38,
-      "improving": 14,
-      "worsening": 11,
+      "improving": 11,
+      "worsening": 14,
       "neutral": 13,
-      "surpriseCount": 4
+      "surpriseCount": 2
     },
-    "headline": "38指標中、改善傾向が14件、悪化傾向が11件、横ばい・中立が13件です。",
+    "headline": "38指標中、改善傾向が11件、悪化傾向が14件、横ばい・中立が13件です。",
     "improvingList": [
       {
         "id": "gdp_growth_us",
@@ -139,15 +139,6 @@
         "period": {
           "from": "2026-10-01",
           "to": "2026-11-01"
-        }
-      },
-      {
-        "id": "durable_goods_orders_us",
-        "name": "耐久財受注",
-        "category": "景気",
-        "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
         }
       },
       {
@@ -196,15 +187,6 @@
         }
       },
       {
-        "id": "vix_us",
-        "name": "VIX指数（恐怖指数）",
-        "category": "為替・市場",
-        "period": {
-          "from": "2026-12-18",
-          "to": "2026-12-21"
-        }
-      },
-      {
         "id": "credit_spread_us",
         "name": "社債の信用スプレッド（Baa社債利回り-米10年債）",
         "category": "金利",
@@ -214,12 +196,12 @@
         }
       },
       {
-        "id": "personal_income_mom_us",
-        "name": "個人所得（前月比）",
-        "category": "雇用・所得",
+        "id": "real_pce_mom_us",
+        "name": "実質個人消費支出（前月比）",
+        "category": "景気",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       },
       {
@@ -229,15 +211,6 @@
         "period": {
           "from": "2026-11-01",
           "to": "2026-12-01"
-        }
-      },
-      {
-        "id": "new_home_sales_us",
-        "name": "新築住宅販売件数",
-        "category": "景気",
-        "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
         }
       },
       {
@@ -254,6 +227,15 @@
       {
         "id": "industrial_production_us",
         "name": "鉱工業生産指数",
+        "category": "景気",
+        "period": {
+          "from": "2026-10-01",
+          "to": "2026-11-01"
+        }
+      },
+      {
+        "id": "durable_goods_orders_us",
+        "name": "耐久財受注",
         "category": "景気",
         "period": {
           "from": "2026-10-01",
@@ -315,6 +297,15 @@
         }
       },
       {
+        "id": "vix_us",
+        "name": "VIX指数（恐怖指数）",
+        "category": "為替・市場",
+        "period": {
+          "from": "2026-12-21",
+          "to": "2026-12-22"
+        }
+      },
+      {
         "id": "building_permits_us",
         "name": "新築住宅建築許可件数",
         "category": "景気",
@@ -333,18 +324,27 @@
         }
       },
       {
-        "id": "real_pce_mom_us",
-        "name": "実質個人消費支出（前月比）",
-        "category": "景気",
+        "id": "personal_income_mom_us",
+        "name": "個人所得（前月比）",
+        "category": "雇用・所得",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       },
       {
         "id": "ppi_core_yoy_us",
         "name": "生産者物価指数（PPI・コア）",
         "category": "物価",
+        "period": {
+          "from": "2026-10-01",
+          "to": "2026-11-01"
+        }
+      },
+      {
+        "id": "new_home_sales_us",
+        "name": "新築住宅販売件数",
+        "category": "景気",
         "period": {
           "from": "2026-10-01",
           "to": "2026-11-01"
@@ -366,8 +366,8 @@
         "name": "コアPCE物価指数",
         "category": "物価",
         "period": {
-          "from": "2026-09-01",
-          "to": "2026-10-01"
+          "from": "2026-10-01",
+          "to": "2026-11-01"
         }
       },
       {
@@ -429,8 +429,8 @@
         "name": "WTI原油価格",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-14",
-          "to": "2026-12-15"
+          "from": "2026-12-21",
+          "to": "2026-12-22"
         }
       },
       {
@@ -485,17 +485,8 @@
         "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-08",
-          "to": "2026-12-21"
-        }
-      },
-      {
-        "id": "personal_income_mom_us",
-        "name": "個人所得（前月比）",
-        "category": "雇用・所得",
-        "period": {
-          "from": "2026-08-01",
-          "to": "2026-10-01"
+          "from": "2026-12-09",
+          "to": "2026-12-22"
         }
       },
       {
@@ -505,15 +496,6 @@
         "period": {
           "from": "2026-10-01",
           "to": "2026-12-01"
-        }
-      },
-      {
-        "id": "new_home_sales_us",
-        "name": "新築住宅販売件数",
-        "category": "景気",
-        "period": {
-          "from": "2026-08-01",
-          "to": "2026-10-01"
         }
       }
     ],
@@ -543,15 +525,6 @@
         "period": {
           "from": "2026-09-01",
           "to": "2026-11-01"
-        }
-      },
-      {
-        "id": "real_pce_mom_us",
-        "name": "実質個人消費支出（前月比）",
-        "category": "景気",
-        "period": {
-          "from": "2026-08-01",
-          "to": "2026-10-01"
         }
       },
       {
@@ -708,7 +681,7 @@
         "reference": {
           "label": "平常時の目安 20",
           "value": 20,
-          "current": 17
+          "current": 17.35
         }
       },
       {
@@ -722,13 +695,23 @@
         }
       },
       {
+        "id": "real_pce_mom_us",
+        "name": "実質個人消費支出（前月比）",
+        "category": "景気",
+        "reference": {
+          "label": "0＝増加・減少の分岐",
+          "value": 0,
+          "current": 0.34
+        }
+      },
+      {
         "id": "personal_income_mom_us",
         "name": "個人所得（前月比）",
         "category": "雇用・所得",
         "reference": {
           "label": "0＝増加・減少の分岐",
           "value": 0,
-          "current": 0.73
+          "current": 0.34
         }
       },
       {
@@ -801,16 +784,6 @@
           "label": "0＝黒字・赤字の分岐",
           "value": 0,
           "current": -120267
-        }
-      },
-      {
-        "id": "real_pce_mom_us",
-        "name": "実質個人消費支出（前月比）",
-        "category": "景気",
-        "reference": {
-          "label": "0＝増加・減少の分岐",
-          "value": 0,
-          "current": -0.03
         }
       }
     ],
@@ -983,13 +956,6 @@
         "category": "対外",
         "detail": "目安「0＝黒字・赤字の分岐」を下回っており、注意が必要な水準です。",
         "text": "貿易収支は現在、目安「0＝黒字・赤字の分岐」を下回っており、注意が必要な水準です。"
-      },
-      {
-        "id": "real_pce_mom_us",
-        "name": "実質個人消費支出（前月比）",
-        "category": "景気",
-        "detail": "目安「0＝増加・減少の分岐」を下回っており、注意が必要な水準です。",
-        "text": "実質個人消費支出（前月比）は現在、目安「0＝増加・減少の分岐」を下回っており、注意が必要な水準です。"
       }
     ],
     "surpriseFindings": [
@@ -1010,24 +976,6 @@
         "level": "high",
         "detail": "非常に大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-2.6）。",
         "text": "貿易収支で非常に大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-2.6）。"
-      },
-      {
-        "id": "new_home_sales_us",
-        "name": "新築住宅販売件数",
-        "category": "景気",
-        "z": 1.7,
-        "level": "mid",
-        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=1.7）。",
-        "text": "新築住宅販売件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=1.7）。"
-      },
-      {
-        "id": "building_permits_us",
-        "name": "新築住宅建築許可件数",
-        "category": "景気",
-        "z": -1.6,
-        "level": "mid",
-        "detail": "やや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.6）。",
-        "text": "新築住宅建築許可件数でやや大きな変化が見られました（過去の変動幅と比べて統計的に珍しい動き、z=-1.6）。"
       }
     ],
     "changeWatchFindings": [
@@ -1083,26 +1031,6 @@
         },
         "detail": "直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。",
         "text": "ミシガン大学消費者信頼感指数は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。"
-      },
-      {
-        "id": "durable_goods_orders_us",
-        "name": "耐久財受注",
-        "category": "景気",
-        "favorable": true,
-        "flipped": true,
-        "proximity": 100,
-        "period": {
-          "recent": {
-            "from": "2026-08-01",
-            "to": "2026-10-01"
-          },
-          "prior": {
-            "from": "2026-05-01",
-            "to": "2026-07-01"
-          }
-        },
-        "detail": "直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から改善方向に転じました（転換点を通過）。",
-        "text": "耐久財受注は、直近（2026-08-01〜2026-10-01）の傾向が、その前（2026-05-01〜2026-07-01）から改善方向に転じました（転換点を通過）。"
       },
       {
         "id": "retail_sales_us",
@@ -1245,6 +1173,46 @@
         "text": "フィラデルフィア連銀 製造業景況指数は、直近（2026-10-01〜2026-12-01）の傾向が、その前（2026-07-01〜2026-09-01）から悪化方向に転じました（転換点を通過）。"
       },
       {
+        "id": "real_pce_mom_us",
+        "name": "実質個人消費支出（前月比）",
+        "category": "景気",
+        "favorable": false,
+        "flipped": true,
+        "proximity": 100,
+        "period": {
+          "recent": {
+            "from": "2026-09-01",
+            "to": "2026-11-01"
+          },
+          "prior": {
+            "from": "2026-06-01",
+            "to": "2026-08-01"
+          }
+        },
+        "detail": "直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。",
+        "text": "実質個人消費支出（前月比）は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。"
+      },
+      {
+        "id": "new_home_sales_us",
+        "name": "新築住宅販売件数",
+        "category": "景気",
+        "favorable": false,
+        "flipped": true,
+        "proximity": 100,
+        "period": {
+          "recent": {
+            "from": "2026-09-01",
+            "to": "2026-11-01"
+          },
+          "prior": {
+            "from": "2026-06-01",
+            "to": "2026-08-01"
+          }
+        },
+        "detail": "直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。",
+        "text": "新築住宅販売件数は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。"
+      },
+      {
         "id": "adp_employment_us",
         "name": "ADP全米雇用者数（民間・前月差）",
         "category": "雇用・所得",
@@ -1263,6 +1231,26 @@
         },
         "detail": "直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から改善方向に転じました（転換点を通過）。",
         "text": "ADP全米雇用者数（民間・前月差）は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から改善方向に転じました（転換点を通過）。"
+      },
+      {
+        "id": "personal_income_mom_us",
+        "name": "個人所得（前月比）",
+        "category": "雇用・所得",
+        "favorable": false,
+        "flipped": false,
+        "proximity": 97,
+        "period": {
+          "recent": {
+            "from": "2026-09-01",
+            "to": "2026-11-01"
+          },
+          "prior": {
+            "from": "2026-06-01",
+            "to": "2026-08-01"
+          }
+        },
+        "detail": "直近（2026-09-01〜2026-11-01）は悪化方向ですが、その前（2026-06-01〜2026-08-01）と比べて勢いが3%まで弱まっています。悪化の勢いが鈍化しており、改善に転じる兆しの可能性があります。",
+        "text": "個人所得（前月比）は直近（2026-09-01〜2026-11-01）悪化方向ですが、その前（2026-06-01〜2026-08-01）と比べて勢いが3%まで弱まっています。悪化の勢いが鈍化しており、改善に転じる兆しの可能性があります。"
       },
       {
         "id": "yield_curve_spread_us",
@@ -1303,6 +1291,26 @@
         },
         "detail": "直近（2026-09-01〜2026-11-01）は改善方向ですが、その前（2026-06-01〜2026-08-01）と比べて勢いが12%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。",
         "text": "鉱工業生産指数は直近（2026-09-01〜2026-11-01）改善方向ですが、その前（2026-06-01〜2026-08-01）と比べて勢いが12%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。"
+      },
+      {
+        "id": "durable_goods_orders_us",
+        "name": "耐久財受注",
+        "category": "景気",
+        "favorable": true,
+        "flipped": false,
+        "proximity": 74,
+        "period": {
+          "recent": {
+            "from": "2026-09-01",
+            "to": "2026-11-01"
+          },
+          "prior": {
+            "from": "2026-06-01",
+            "to": "2026-08-01"
+          }
+        },
+        "detail": "直近（2026-09-01〜2026-11-01）は改善方向ですが、その前（2026-06-01〜2026-08-01）と比べて勢いが26%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。",
+        "text": "耐久財受注は直近（2026-09-01〜2026-11-01）改善方向ですが、その前（2026-06-01〜2026-08-01）と比べて勢いが26%まで弱まっています。改善の勢いが鈍化しており、今後の反転に注意が必要です。"
       },
       {
         "id": "unemployment_rate_us",
@@ -1488,7 +1496,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "BEAが四半期終了の約1か月後に速報を公表、その後2回改定（合計3回発表）。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Real GDP, % Change from Preceding Period (BEA)",
@@ -5952,12 +5960,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 346848,
+          "t": "2026-11-01",
+          "value": 340567,
           "provisional": false
         },
-        "changeFromPrev": 826,
-        "changeFromYearAgo": 39278,
+        "changeFromPrev": -5686,
+        "changeFromYearAgo": 16262,
         "min": {
           "t": "1992-02-01",
           "value": 114535
@@ -5966,7 +5974,7 @@
           "t": "2026-04-01",
           "value": 347767
         },
-        "count": 417,
+        "count": 418,
         "start": "1992-02-01"
       },
       "changeWatch": null,
@@ -7637,7 +7645,11 @@
         },
         {
           "t": "2026-10-01",
-          "value": 346848
+          "value": 346253
+        },
+        {
+          "t": "2026-11-01",
+          "value": 340567
         }
       ]
     },
@@ -11399,7 +11411,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "BEAが対象月の翌月末ごろ、個人所得・支出統計の一部として8:30 ETに公表。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "PCE Price Index Excluding Food and Energy (BEA)",
@@ -11407,12 +11419,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 3.26,
+          "t": "2026-11-01",
+          "value": 3.41,
           "provisional": false
         },
-        "changeFromPrev": 0.12,
-        "changeFromYearAgo": 0.56,
+        "changeFromPrev": 0.09,
+        "changeFromYearAgo": 0.69,
         "min": {
           "t": "2009-07-01",
           "value": 0.63
@@ -11421,7 +11433,7 @@
           "t": "2022-09-01",
           "value": 5.64
         },
-        "count": 442,
+        "count": 443,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -13184,15 +13196,19 @@
         },
         {
           "t": "2026-08-01",
-          "value": 3.05
+          "value": 3.06
         },
         {
           "t": "2026-09-01",
-          "value": 3.14
+          "value": 3.18
         },
         {
           "t": "2026-10-01",
-          "value": 3.26
+          "value": 3.32
+        },
+        {
+          "t": "2026-11-01",
+          "value": 3.41
         }
       ]
     },
@@ -73313,7 +73329,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": "2026-12-24",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
@@ -73321,12 +73337,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-21",
-          "value": 17,
+          "t": "2026-12-22",
+          "value": 17.35,
           "provisional": false
         },
-        "changeFromPrev": -0.39,
-        "changeFromYearAgo": 2.09,
+        "changeFromPrev": 0.35,
+        "changeFromYearAgo": 3.27,
         "min": {
           "t": "2017-11-03",
           "value": 9.14
@@ -73335,7 +73351,7 @@
           "t": "2020-03-16",
           "value": 82.69
         },
-        "count": 2792,
+        "count": 2793,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -84507,6 +84523,10 @@
         {
           "t": "2026-12-21",
           "value": 17
+        },
+        {
+          "t": "2026-12-22",
+          "value": 17.35
         }
       ]
     },
@@ -84571,7 +84591,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "米国センサス局が、新築住宅着工・許可件数として毎月中旬ごろに公表。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "New Private Housing Units Authorized by Building Permits (U.S. Census Bureau)",
@@ -84580,11 +84600,11 @@
       "summary": {
         "latest": {
           "t": "2026-11-01",
-          "value": 1191,
+          "value": 1214,
           "provisional": false
         },
-        "changeFromPrev": -106,
-        "changeFromYearAgo": -223,
+        "changeFromPrev": -83,
+        "changeFromYearAgo": -200,
         "min": {
           "t": "2009-03-01",
           "value": 513
@@ -86368,7 +86388,7 @@
         },
         {
           "t": "2026-11-01",
-          "value": 1191
+          "value": 1214
         }
       ]
     },
@@ -112865,7 +112885,7 @@
         }
       },
       "releaseSchedule": "米エネルギー情報局（EIA）が毎営業日公表。FREDへの反映は数日遅れることがある。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": "2026-12-30",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Crude Oil Prices: West Texas Intermediate (EIA)",
@@ -112873,12 +112893,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-15",
-          "value": 77.73,
+          "t": "2026-12-22",
+          "value": 86.64,
           "provisional": false
         },
-        "changeFromPrev": -1.46,
-        "changeFromYearAgo": 20.76,
+        "changeFromPrev": 2.17,
+        "changeFromYearAgo": 28.46,
         "min": {
           "t": "2020-04-20",
           "value": -36.98
@@ -112887,7 +112907,7 @@
           "t": "2022-03-08",
           "value": 123.64
         },
-        "count": 2741,
+        "count": 2746,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -123855,6 +123875,26 @@
         {
           "t": "2026-12-15",
           "value": 77.73
+        },
+        {
+          "t": "2026-12-16",
+          "value": 80.1
+        },
+        {
+          "t": "2026-12-17",
+          "value": 83.67
+        },
+        {
+          "t": "2026-12-18",
+          "value": 83.67
+        },
+        {
+          "t": "2026-12-21",
+          "value": 84.47
+        },
+        {
+          "t": "2026-12-22",
+          "value": 86.64
         }
       ]
     },
@@ -124998,7 +125038,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "BEAが個人所得・支出統計として毎月下旬に公表（コアPCE物価指数と同日）。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Real Personal Consumption Expenditures (BEA)",
@@ -125006,12 +125046,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": -0.03,
+          "t": "2026-11-01",
+          "value": 0.34,
           "provisional": false
         },
-        "changeFromPrev": -0.14,
-        "changeFromYearAgo": -0.21,
+        "changeFromPrev": 0.45,
+        "changeFromYearAgo": 0.17,
         "min": {
           "t": "2020-04-01",
           "value": -10.95
@@ -125020,7 +125060,7 @@
           "t": "2020-05-01",
           "value": 8.32
         },
-        "count": 237,
+        "count": 238,
         "start": "2007-02-01"
       },
       "changeWatch": null,
@@ -125959,19 +125999,23 @@
         },
         {
           "t": "2026-07-01",
-          "value": 0.18
+          "value": 0.13
         },
         {
           "t": "2026-08-01",
-          "value": 0.63
+          "value": 0.61
         },
         {
           "t": "2026-09-01",
-          "value": 0.11
+          "value": 0.12
         },
         {
           "t": "2026-10-01",
-          "value": -0.03
+          "value": -0.11
+        },
+        {
+          "t": "2026-11-01",
+          "value": 0.34
         }
       ]
     },
@@ -126041,7 +126085,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "BEAが個人所得・支出統計として毎月下旬に公表（コアPCE物価指数と同日）。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Personal Income (BEA)",
@@ -126049,12 +126093,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 0.73,
+          "t": "2026-11-01",
+          "value": 0.34,
           "provisional": false
         },
-        "changeFromPrev": 0.45,
-        "changeFromYearAgo": 0.64,
+        "changeFromPrev": -0.42,
+        "changeFromYearAgo": -0.05,
         "min": {
           "t": "2021-04-01",
           "value": -12.94
@@ -126063,7 +126107,7 @@
           "t": "2021-03-01",
           "value": 20.77
         },
-        "count": 442,
+        "count": 443,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -127822,19 +127866,23 @@
         },
         {
           "t": "2026-07-01",
-          "value": 0.34
+          "value": 0.36
         },
         {
           "t": "2026-08-01",
-          "value": 0.34
+          "value": 0.35
         },
         {
           "t": "2026-09-01",
-          "value": 0.28
+          "value": 0.27
         },
         {
           "t": "2026-10-01",
-          "value": 0.73
+          "value": 0.76
+        },
+        {
+          "t": "2026-11-01",
+          "value": 0.34
         }
       ]
     },
@@ -133311,7 +133359,7 @@
       },
       "releaseTimeET": "10:00",
       "releaseSchedule": "米国センサス局が、新築住宅販売として毎月下旬ごろに公表。",
-      "nextRelease": "2026-12-23",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "New One Family Houses Sold: United States (U.S. Census Bureau)",
@@ -133319,12 +133367,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-10-01",
-          "value": 701,
+          "t": "2026-11-01",
+          "value": 562,
           "provisional": false
         },
-        "changeFromPrev": 87,
-        "changeFromYearAgo": 49,
+        "changeFromPrev": -70,
+        "changeFromYearAgo": -195,
         "min": {
           "t": "2011-02-01",
           "value": 270
@@ -133333,7 +133381,7 @@
           "t": "2005-07-01",
           "value": 1389
         },
-        "count": 442,
+        "count": 443,
         "start": "1990-01-01"
       },
       "changeWatch": null,
@@ -135096,15 +135144,19 @@
         },
         {
           "t": "2026-08-01",
-          "value": 680
+          "value": 665
         },
         {
           "t": "2026-09-01",
-          "value": 614
+          "value": 615
         },
         {
           "t": "2026-10-01",
-          "value": 701
+          "value": 632
+        },
+        {
+          "t": "2026-11-01",
+          "value": 562
         }
       ]
     },

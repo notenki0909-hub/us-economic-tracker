@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:43:23.879Z",
+ "generatedAt": "2026-12-23T19:51:15.783Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -359,6 +359,13 @@
     "value": 346717,
     "kind": "detected",
     "prev": 345942
+   },
+   {
+    "date": "2026-12-23",
+    "t": "2026-11-01",
+    "value": 340567,
+    "kind": "detected",
+    "prev": 346253
    }
   ],
   "job_openings_us": [
@@ -405,6 +412,13 @@
     "value": 3.26,
     "kind": "official",
     "prev": 3.14
+   },
+   {
+    "date": "2026-12-23",
+    "t": "2026-11-01",
+    "value": 3.41,
+    "kind": "official",
+    "prev": 3.32
    }
   ],
   "fed_funds_rate_us": [
@@ -739,6 +753,13 @@
     "value": 701,
     "kind": "official",
     "prev": 614
+   },
+   {
+    "date": "2026-12-23",
+    "t": "2026-11-01",
+    "value": 562,
+    "kind": "official",
+    "prev": 632
    }
   ],
   "case_shiller_20_yoy_us": [
@@ -780,6 +801,13 @@
     "value": -0.03,
     "kind": "official",
     "prev": 0.11
+   },
+   {
+    "date": "2026-12-23",
+    "t": "2026-11-01",
+    "value": 0.34,
+    "kind": "official",
+    "prev": -0.11
    }
   ],
   "personal_income_mom_us": [
@@ -796,6 +824,13 @@
     "value": 0.73,
     "kind": "official",
     "prev": 0.28
+   },
+   {
+    "date": "2026-12-23",
+    "t": "2026-11-01",
+    "value": 0.34,
+    "kind": "official",
+    "prev": 0.76
    }
   ],
   "adp_employment_us": [

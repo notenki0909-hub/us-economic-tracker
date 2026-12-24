@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:48:42.396Z",
+  "generatedAt": "2026-12-24T19:52:13.310Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,15 +113,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-24T07:48:42.404Z",
+    "generatedAt": "2026-12-24T19:52:13.317Z",
     "stats": {
       "total": 38,
       "improving": 10,
-      "worsening": 14,
-      "neutral": 14,
+      "worsening": 13,
+      "neutral": 15,
       "surpriseCount": 2
     },
-    "headline": "38指標中、改善傾向が10件、悪化傾向が14件、横ばい・中立が14件です。",
+    "headline": "38指標中、改善傾向が10件、悪化傾向が13件、横ばい・中立が15件です。",
     "improvingList": [
       {
         "id": "gdp_growth_us",
@@ -160,15 +160,6 @@
         }
       },
       {
-        "id": "jobless_claims_us",
-        "name": "新規失業保険申請件数",
-        "category": "雇用・所得",
-        "period": {
-          "from": "2026-12-05",
-          "to": "2026-12-12"
-        }
-      },
-      {
         "id": "job_openings_us",
         "name": "JOLTS求人件数",
         "category": "雇用・所得",
@@ -180,6 +171,15 @@
       {
         "id": "sp500_us",
         "name": "S&P500種株価指数",
+        "category": "為替・市場",
+        "period": {
+          "from": "2026-12-22",
+          "to": "2026-12-23"
+        }
+      },
+      {
+        "id": "vix_us",
+        "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
         "period": {
           "from": "2026-12-22",
@@ -279,15 +279,6 @@
         }
       },
       {
-        "id": "vix_us",
-        "name": "VIX指数（恐怖指数）",
-        "category": "為替・市場",
-        "period": {
-          "from": "2026-12-21",
-          "to": "2026-12-22"
-        }
-      },
-      {
         "id": "building_permits_us",
         "name": "新築住宅建築許可件数",
         "category": "景気",
@@ -362,6 +353,15 @@
         }
       },
       {
+        "id": "jobless_claims_us",
+        "name": "新規失業保険申請件数",
+        "category": "雇用・所得",
+        "period": {
+          "from": "2026-12-12",
+          "to": "2026-12-19"
+        }
+      },
+      {
         "id": "fed_funds_rate_us",
         "name": "FF金利（政策金利）",
         "category": "金利",
@@ -411,8 +411,8 @@
         "name": "30年固定住宅ローン金利",
         "category": "金利",
         "period": {
-          "from": "2026-12-10",
-          "to": "2026-12-17"
+          "from": "2026-12-17",
+          "to": "2026-12-24"
         }
       },
       {
@@ -472,6 +472,15 @@
     ],
     "continuingImprovingList": [
       {
+        "id": "jobless_claims_us",
+        "name": "新規失業保険申請件数",
+        "category": "雇用・所得",
+        "period": {
+          "from": "2026-11-28",
+          "to": "2026-12-19"
+        }
+      },
+      {
         "id": "sp500_us",
         "name": "S&P500種株価指数",
         "category": "為替・市場",
@@ -485,8 +494,8 @@
         "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-09",
-          "to": "2026-12-22"
+          "from": "2026-12-10",
+          "to": "2026-12-23"
         }
       },
       {
@@ -675,7 +684,7 @@
         "reference": {
           "label": "平常時の目安 20",
           "value": 20,
-          "current": 17.35
+          "current": 15.68
         }
       },
       {
@@ -1085,26 +1094,6 @@
         },
         "detail": "直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。",
         "text": "非農業部門雇用者数は、直近（2026-09-01〜2026-11-01）の傾向が、その前（2026-06-01〜2026-08-01）から悪化方向に転じました（転換点を通過）。"
-      },
-      {
-        "id": "jobless_claims_us",
-        "name": "新規失業保険申請件数",
-        "category": "雇用・所得",
-        "favorable": true,
-        "flipped": true,
-        "proximity": 100,
-        "period": {
-          "recent": {
-            "from": "2026-11-21",
-            "to": "2026-12-12"
-          },
-          "prior": {
-            "from": "2026-10-24",
-            "to": "2026-11-14"
-          }
-        },
-        "detail": "直近（2026-11-21〜2026-12-12）の傾向が、その前（2026-10-24〜2026-11-14）から改善方向に転じました（転換点を通過）。",
-        "text": "新規失業保険申請件数は、直近（2026-11-21〜2026-12-12）の傾向が、その前（2026-10-24〜2026-11-14）から改善方向に転じました（転換点を通過）。"
       },
       {
         "id": "job_openings_us",
@@ -19690,7 +19679,7 @@
       },
       "releaseTimeET": "08:30",
       "releaseSchedule": "米国労働省が毎週木曜日8:30 ETに公表。",
-      "nextRelease": "2026-12-24",
+      "nextRelease": "2026-12-31",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "Initial Claims (U.S. Department of Labor)",
@@ -19698,12 +19687,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-12",
+          "t": "2026-12-19",
           "value": 181000,
           "provisional": false
         },
-        "changeFromPrev": -14000,
-        "changeFromYearAgo": -54000,
+        "changeFromPrev": 0,
+        "changeFromYearAgo": -43000,
         "min": {
           "t": "2026-11-28",
           "value": 181000
@@ -19712,7 +19701,7 @@
           "t": "2020-04-04",
           "value": 6137000
         },
-        "count": 572,
+        "count": 573,
         "start": "2016-01-02"
       },
       "changeWatch": null,
@@ -22003,6 +21992,10 @@
         },
         {
           "t": "2026-12-12",
+          "value": 181000
+        },
+        {
+          "t": "2026-12-19",
           "value": 181000
         }
       ]
@@ -73351,7 +73344,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-24",
+      "nextRelease": "2026-12-28",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
@@ -73359,12 +73352,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-22",
-          "value": 17.35,
+          "t": "2026-12-23",
+          "value": 15.68,
           "provisional": false
         },
-        "changeFromPrev": 0.35,
-        "changeFromYearAgo": 3.27,
+        "changeFromPrev": -1.67,
+        "changeFromYearAgo": 1.68,
         "min": {
           "t": "2017-11-03",
           "value": 9.14
@@ -73373,7 +73366,7 @@
           "t": "2020-03-16",
           "value": 82.69
         },
-        "count": 2793,
+        "count": 2794,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -84549,6 +84542,10 @@
         {
           "t": "2026-12-22",
           "value": 17.35
+        },
+        {
+          "t": "2026-12-23",
+          "value": 15.68
         }
       ]
     },
@@ -86479,7 +86476,7 @@
       },
       "releaseTimeET": "12:00",
       "releaseSchedule": "フレディマックが毎週木曜日に公表。",
-      "nextRelease": "2026-12-24",
+      "nextRelease": "2026-12-31",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "30-Year Fixed Rate Mortgage Average in the United States (Freddie Mac)",
@@ -86487,12 +86484,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-17",
-          "value": 7.15,
+          "t": "2026-12-24",
+          "value": 7.21,
           "provisional": false
         },
-        "changeFromPrev": -0.08,
-        "changeFromYearAgo": 0.93,
+        "changeFromPrev": 0.06,
+        "changeFromYearAgo": 1.03,
         "min": {
           "t": "2021-01-07",
           "value": 2.65
@@ -86501,7 +86498,7 @@
           "t": "2023-10-26",
           "value": 7.79
         },
-        "count": 572,
+        "count": 573,
         "start": "2016-01-07"
       },
       "changeWatch": null,
@@ -88793,6 +88790,10 @@
         {
           "t": "2026-12-17",
           "value": 7.15
+        },
+        {
+          "t": "2026-12-24",
+          "value": 7.21
         }
       ]
     },

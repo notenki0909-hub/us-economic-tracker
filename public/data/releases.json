@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T23:42:28.696Z",
+ "generatedAt": "2026-12-29T21:06:45.030Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -797,6 +797,13 @@
     "value": 2.56,
     "kind": "official",
     "prev": 2.62
+   },
+   {
+    "date": "2026-12-29",
+    "t": "2026-10-01",
+    "value": 2.45,
+    "kind": "official",
+    "prev": 2.55
    }
   ],
   "gdp_growth_us": [

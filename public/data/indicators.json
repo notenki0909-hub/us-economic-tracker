@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:42:28.625Z",
+  "generatedAt": "2026-12-29T21:06:44.939Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,15 +113,15 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-28T23:42:28.632Z",
+    "generatedAt": "2026-12-29T21:06:44.946Z",
     "stats": {
       "total": 38,
-      "improving": 10,
-      "worsening": 12,
+      "improving": 8,
+      "worsening": 14,
       "neutral": 16,
       "surpriseCount": 2
     },
-    "headline": "38指標中、改善傾向が10件、悪化傾向が12件、横ばい・中立が16件です。",
+    "headline": "38指標中、改善傾向が8件、悪化傾向が14件、横ばい・中立が16件です。",
     "improvingList": [
       {
         "id": "gdp_growth_us",
@@ -166,24 +166,6 @@
         "period": {
           "from": "2026-09-01",
           "to": "2026-10-01"
-        }
-      },
-      {
-        "id": "sp500_us",
-        "name": "S&P500種株価指数",
-        "category": "為替・市場",
-        "period": {
-          "from": "2026-12-23",
-          "to": "2026-12-24"
-        }
-      },
-      {
-        "id": "vix_us",
-        "name": "VIX指数（恐怖指数）",
-        "category": "為替・市場",
-        "period": {
-          "from": "2026-12-23",
-          "to": "2026-12-24"
         }
       },
       {
@@ -276,6 +258,24 @@
         "period": {
           "from": "2026-09-01",
           "to": "2026-10-01"
+        }
+      },
+      {
+        "id": "sp500_us",
+        "name": "S&P500種株価指数",
+        "category": "為替・市場",
+        "period": {
+          "from": "2026-12-24",
+          "to": "2026-12-28"
+        }
+      },
+      {
+        "id": "vix_us",
+        "name": "VIX指数（恐怖指数）",
+        "category": "為替・市場",
+        "period": {
+          "from": "2026-12-24",
+          "to": "2026-12-28"
         }
       },
       {
@@ -456,8 +456,8 @@
         "name": "S&Pケースシラー住宅価格（20都市・前年比）",
         "category": "景気",
         "period": {
-          "from": "2026-08-01",
-          "to": "2026-09-01"
+          "from": "2026-09-01",
+          "to": "2026-10-01"
         }
       },
       {
@@ -485,8 +485,8 @@
         "name": "VIX指数（恐怖指数）",
         "category": "為替・市場",
         "period": {
-          "from": "2026-12-11",
-          "to": "2026-12-24"
+          "from": "2026-12-14",
+          "to": "2026-12-28"
         }
       },
       {
@@ -675,7 +675,7 @@
         "reference": {
           "label": "平常時の目安 20",
           "value": 20,
-          "current": 14.82
+          "current": 15.43
         }
       },
       {
@@ -1155,16 +1155,16 @@
         "proximity": 100,
         "period": {
           "recent": {
-            "from": "2026-12-11",
-            "to": "2026-12-24"
+            "from": "2026-12-14",
+            "to": "2026-12-28"
           },
           "prior": {
-            "from": "2026-11-27",
-            "to": "2026-12-10"
+            "from": "2026-11-30",
+            "to": "2026-12-11"
           }
         },
-        "detail": "直近（2026-12-11〜2026-12-24）の傾向が、その前（2026-11-27〜2026-12-10）から改善方向に転じました（転換点を通過）。",
-        "text": "S&P500種株価指数は、直近（2026-12-11〜2026-12-24）の傾向が、その前（2026-11-27〜2026-12-10）から改善方向に転じました（転換点を通過）。"
+        "detail": "直近（2026-12-14〜2026-12-28）の傾向が、その前（2026-11-30〜2026-12-11）から改善方向に転じました（転換点を通過）。",
+        "text": "S&P500種株価指数は、直近（2026-12-14〜2026-12-28）の傾向が、その前（2026-11-30〜2026-12-11）から改善方向に転じました（転換点を通過）。"
       },
       {
         "id": "credit_spread_us",
@@ -63234,7 +63234,7 @@
         }
       },
       "releaseSchedule": "取引時間中は常時更新。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-29",
+      "nextRelease": "2026-12-30",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "S&P 500 (S&P Dow Jones Indices)",
@@ -63242,12 +63242,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-24",
-          "value": 7430.93,
+          "t": "2026-12-28",
+          "value": 7418.97,
           "provisional": false
         },
-        "changeFromPrev": 52.49,
-        "changeFromYearAgo": 498.88,
+        "changeFromPrev": -11.96,
+        "changeFromYearAgo": 489.03,
         "min": {
           "t": "2020-03-23",
           "value": 2237.4
@@ -63257,14 +63257,10 @@
           "value": 7818.93
         },
         "count": 2511,
-        "start": "2016-12-29"
+        "start": "2016-12-30"
       },
       "changeWatch": null,
       "points": [
-        {
-          "t": "2016-12-29",
-          "value": 2249.26
-        },
         {
           "t": "2016-12-30",
           "value": 2238.83
@@ -73304,6 +73300,10 @@
         {
           "t": "2026-12-24",
           "value": 7430.93
+        },
+        {
+          "t": "2026-12-28",
+          "value": 7418.97
         }
       ]
     },
@@ -73387,7 +73387,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-29",
+      "nextRelease": "2026-12-30",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
@@ -73395,12 +73395,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-24",
-          "value": 14.82,
+          "t": "2026-12-28",
+          "value": 15.43,
           "provisional": false
         },
-        "changeFromPrev": -0.86,
-        "changeFromYearAgo": 1.35,
+        "changeFromPrev": 0.61,
+        "changeFromYearAgo": 1.83,
         "min": {
           "t": "2017-11-03",
           "value": 9.14
@@ -73409,7 +73409,7 @@
           "t": "2020-03-16",
           "value": 82.69
         },
-        "count": 2795,
+        "count": 2796,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -84593,6 +84593,10 @@
         {
           "t": "2026-12-24",
           "value": 14.82
+        },
+        {
+          "t": "2026-12-28",
+          "value": 15.43
         }
       ]
     },
@@ -132112,7 +132116,7 @@
       },
       "releaseTimeET": "09:00",
       "releaseSchedule": "S&Pダウ・ジョーンズが毎月最終火曜日に、2か月前のデータを公表。",
-      "nextRelease": "2026-12-29",
+      "nextRelease": "2027-01-26",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "S&P Cotality Case-Shiller 20-City Composite Home Price Index (NSA)",
@@ -132120,12 +132124,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-09-01",
-          "value": 2.56,
+          "t": "2026-10-01",
+          "value": 2.45,
           "provisional": false
         },
-        "changeFromPrev": -0.06,
-        "changeFromYearAgo": 1.17,
+        "changeFromPrev": -0.1,
+        "changeFromYearAgo": 1.11,
         "min": {
           "t": "2009-01-01",
           "value": -19.01
@@ -132134,7 +132138,7 @@
           "t": "2022-04-01",
           "value": 21.3
         },
-        "count": 309,
+        "count": 310,
         "start": "2001-01-01"
       },
       "changeWatch": null,
@@ -133357,23 +133361,27 @@
         },
         {
           "t": "2026-05-01",
-          "value": 1.75
+          "value": 1.74
         },
         {
           "t": "2026-06-01",
-          "value": 2.18
+          "value": 2.2
         },
         {
           "t": "2026-07-01",
-          "value": 2.47
+          "value": 2.48
         },
         {
           "t": "2026-08-01",
-          "value": 2.62
+          "value": 2.63
         },
         {
           "t": "2026-09-01",
-          "value": 2.56
+          "value": 2.55
+        },
+        {
+          "t": "2026-10-01",
+          "value": 2.45
         }
       ]
     },

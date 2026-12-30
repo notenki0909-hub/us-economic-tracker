@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T08:00:11.022Z",
+ "generatedAt": "2026-12-30T20:37:21.277Z",
  "source": "FRB（連邦準備制度理事会）・カンザスシティ連銀の公式ページ",
  "eventCount": 64,
  "events": [
@@ -2733,8 +2733,29 @@
    "short": "FOMC議事要旨",
    "subtitle": "12/8–12/9会合分（決定日の3週間後に公表）",
    "time": "14:00 ET",
-   "status": "scheduled",
-   "links": []
+   "status": "done",
+   "links": [
+    {
+     "label": "議事要旨（公式）",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+    }
+   ],
+   "excerpt": [
+    {
+     "heading": "委員会の決定（Committee Policy Actions）",
+     "paragraphs": [
+      "In support of the Committee's dual-mandate goals, all members agreed to raise the target range for the federal funds rate 1/4 percentage point to 4 to 4-1/4 percent and reaffirmed the FOMC's policy of maintaining ample reserves in the banking system. Members noted that the labor market was stable and that solid growth in economic activity continued amid resilient domestic spending, while inflation remained elevated relative to the Committee's 2 percent goal. The Committee underlined its continuing resolve to achieve its dual-mandate goals by indicating in its postmeeting statement that it \"will deliver price stability.\" Members agreed that the policy action taken would support a timely return of inflation to the Committee's 2 percent goal."
+     ]
+    },
+    {
+     "heading": "スタッフの経済見通し（Staff Economic Outlook）",
+     "paragraphs": [
+      "The staff's inflation forecast was higher than the one prepared for the October meeting, largely reflecting incoming information. Total inflation was expected to step down sharply in 2027 as consumer energy prices decelerated, while the boost to inflation from tariff increases and the data center buildout was expected to mostly fade over the next couple of years. Inflation was expected to be about 2 percent in 2029.",
+      "The staff's outlook for real GDP growth in 2026 and 2027 was a little stronger relative to the forecast prepared for the October meeting, mostly in response to incoming data. Real GDP growth was projected to run at about the same pace as potential through 2029, and the unemployment rate was forecast to remain below the staff's estimate of its longer-run rate.",
+      "The staff continued to view the uncertainty around the projection as substantial, with the outlook clouded by risks associated with persistently high inflation, the pace of AI-related investment, possible productivity gains from AI adoption, and geopolitical developments. Risks to the inflation projection were seen as skewed to the upside, particularly because inflation could end up being more persistent than the staff expected after more than five years of elevated inflation. By contrast, the risks around the forecasts for employment and real GDP growth were seen as more balanced."
+     ]
+    }
+   ]
   },
   {
    "id": "fomc-20270127",

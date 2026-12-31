@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T21:06:45.030Z",
+ "generatedAt": "2026-12-31T20:49:39.167Z",
  "retentionDays": 365,
  "releases": {
   "cpi_yoy_us": [
@@ -167,6 +167,13 @@
     "value": 181000,
     "kind": "official",
     "prev": 181000
+   },
+   {
+    "date": "2026-12-31",
+    "t": "2026-12-26",
+    "value": 188000,
+    "kind": "official",
+    "prev": 182000
    }
   ],
   "fed_balance_sheet_us": [
@@ -634,6 +641,13 @@
     "value": 7.21,
     "kind": "official",
     "prev": 7.15
+   },
+   {
+    "date": "2026-12-31",
+    "t": "2026-12-31",
+    "value": 7.25,
+    "kind": "official",
+    "prev": 7.21
    }
   ],
   "philly_fed_us": [

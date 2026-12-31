@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T20:49:39.104Z",
+  "generatedAt": "2026-12-31T21:29:45.622Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,7 +113,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2026-12-31T20:49:39.108Z",
+    "generatedAt": "2026-12-31T21:29:45.628Z",
     "stats": {
       "total": 38,
       "improving": 10,
@@ -384,8 +384,8 @@
         "name": "米10年国債利回り",
         "category": "金利",
         "period": {
-          "from": "2026-12-28",
-          "to": "2026-12-29"
+          "from": "2026-12-29",
+          "to": "2026-12-30"
         }
       },
       {
@@ -27672,7 +27672,7 @@
         }
       },
       "releaseSchedule": "米財務省・FRBが毎営業日、取引終了後に公表。",
-      "nextRelease": "2026-12-31",
+      "nextRelease": "2027-01-04",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "10-Year Treasury Constant Maturity Rate (Federal Reserve)",
@@ -27680,12 +27680,12 @@
       },
       "summary": {
         "latest": {
-          "t": "2026-12-29",
-          "value": 5.07,
+          "t": "2026-12-30",
+          "value": 5.06,
           "provisional": false
         },
-        "changeFromPrev": 0.03,
-        "changeFromYearAgo": 0.95,
+        "changeFromPrev": -0.01,
+        "changeFromYearAgo": 0.92,
         "min": {
           "t": "2020-08-04",
           "value": 0.52
@@ -27694,7 +27694,7 @@
           "t": "2026-10-05",
           "value": 5.31
         },
-        "count": 2747,
+        "count": 2748,
         "start": "2016-01-04"
       },
       "changeWatch": null,
@@ -38686,6 +38686,10 @@
         {
           "t": "2026-12-29",
           "value": 5.07
+        },
+        {
+          "t": "2026-12-30",
+          "value": 5.06
         }
       ]
     },

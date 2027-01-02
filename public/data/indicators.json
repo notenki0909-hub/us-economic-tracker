@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:52:04.793Z",
+  "generatedAt": "2027-01-02T08:19:21.356Z",
   "source": "FRED（セントルイス連邦準備銀行） https://fred.stlouisfed.org/",
   "note": "各系列は毎回全期間を再取得しています（速報値の改定を反映）。",
   "indicatorCount": 38,
@@ -113,7 +113,7 @@
     }
   },
   "econSummary": {
-    "generatedAt": "2027-01-01T08:52:04.799Z",
+    "generatedAt": "2027-01-02T08:19:21.362Z",
     "stats": {
       "total": 38,
       "improving": 8,
@@ -2229,7 +2229,7 @@
       },
       "releaseTimeET": "10:00",
       "releaseSchedule": "ミシガン大学が毎月2回（月中に速報、月末に確報）公表。",
-      "nextRelease": "2026-12-18",
+      "nextRelease": null,
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "University of Michigan: Consumer Sentiment",
@@ -73445,7 +73445,7 @@
         }
       },
       "releaseSchedule": "CBOEが取引時間中常時算出。本ツールは日次終値を採用。",
-      "nextRelease": "2026-12-31",
+      "nextRelease": "2027-01-04",
       "source": {
         "provider": "FRED（セントルイス連邦準備銀行）",
         "statName": "CBOE Volatility Index: VIX (Cboe)",
